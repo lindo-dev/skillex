@@ -1,0 +1,17 @@
+{
+  "name": "skillex",
+  "version": "0.1.0",
+  "description": "Spec-driven software development workflow: Context, Design, Specification, Implementation, Test and Documentation phases, each producing human-readable markdown as the source of truth, version-controlled in git and browsable via mkdocs.",
+  "author": {
+    "name": "Steffen Lindemann"
+  },
+  "license": "MIT",
+  "keywords": [
+    "sdd",
+    "spec-driven-development",
+    "requirements",
+    "documentation",
+    "mkdocs",
+    "workflow"
+  ]
+}

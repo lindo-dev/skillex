@@ -1,0 +1,31 @@
+# Scaffolded by /skillex-init. Edit site_name/site_description for your
+# project; the nav below is kept in sync by the skillex skills as they add
+# documents — when you add a file by hand, add its nav entry here too.
+site_name: <!-- project name -->
+site_description: <!-- one line -->
+docs_dir: docs
+
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - toc.follow
+
+markdown_extensions:
+  - admonition
+  - tables
+  - toc:
+      permalink: true
+
+nav:
+  - Home: index.md
+  - Context:
+      - Project: context/PROJECT.md
+  - Design:
+      - Use Cases: design/USECASES.md
+      - Architecture: design/ARCHITECTURE.md
+      - UI/UX: design/UI.md
+      - Test Strategy: design/TEST-STRATEGY.md
+  - Specs: []
+  - Tests: []
+  - Guide: []
