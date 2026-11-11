@@ -28,8 +28,8 @@ workflow follows.
    `design/ARCHITECTURE.md#module-auth`). This includes:
    - Specs that `trace:` to it
    - Test reports that `trace:` to an affected spec
-   - `USECASES.md` entries, if `ARCHITECTURE.md` or `UI.md` changed in a
-     way that affects a use case's assumptions
+   - `FEATURES.md` entries, if `ARCHITECTURE.md` or `UI.md` changed in a
+     way that affects a feature's assumptions
 
 6. **Flag each dependent document**: set its `status: needs-revision` and
    append a `## Revision notes` section with one line naming what changed

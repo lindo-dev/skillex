@@ -86,6 +86,19 @@ the interface (API, file exchange, message queue, manual process, etc.).
 
 Write into **Up-/Downstream Systems & Interfaces**.
 
+## 6. Quality Requirements
+
+Ask what quality/non-functional requirements the user already knows about
+— performance, security, availability, usability, scalability,
+maintainability, and similar categories. If a category comes back empty,
+suggest a couple of typical requirements for it and ask if any apply.
+
+Challenge any that are stated as fixed but read as more negotiable —
+ask whether it's genuinely a hard requirement or a preference, and record
+it accordingly.
+
+Write into **Quality Requirements**.
+
 ## Wrap-up
 
 Once all sections have content or an explicit "deferred" note, set

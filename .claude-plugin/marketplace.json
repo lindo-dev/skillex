@@ -1,0 +1,13 @@
+{
+  "name": "skillex",
+  "description": "Spec-driven software development workflow with human-readable markdown as the source of truth.",
+  "owner": {
+    "name": "Steffen Lindemann"
+  },
+  "plugins": [
+    {
+      "name": "skillex",
+      "source": "./"
+    }
+  ]
+}

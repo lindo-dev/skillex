@@ -50,3 +50,11 @@ updated: <!-- YYYY-MM-DD -->
 | System | Direction | Nature of interface | Notes |
 |---|---|---|---|
 | | | | |
+
+## Quality Requirements
+
+<!-- Non-functional requirements already known (performance, security, availability, usability, scalability, maintainability, etc.). Note whether each is fixed or negotiable. -->
+
+| Requirement | Category | Fixed / Negotiable | Notes |
+|---|---|---|---|
+| | | | |

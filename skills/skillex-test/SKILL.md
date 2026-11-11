@@ -1,6 +1,6 @@
 ---
 name: skillex-test
-description: Verify an implemented spec against the test cases defined for its use case, and record the outcome in a TEST-REPORT. Use when starting the Test phase or testing a specific SPEC.
+description: Verify an implemented spec against the test cases defined for its feature, and record the outcome in a TEST-REPORT. Use when starting the Test phase or testing a specific SPEC.
 argument-hint: "[SPEC-NNN]"
 allowed-tools:
   - Read
@@ -16,7 +16,7 @@ allowed-tools:
 
 <objective>
 Execute the test cases from `docs/design/TEST-STRATEGY.md` that verify a
-spec's use case, record results in `docs/tests/TEST-REPORT-SPEC-NNN.md`,
+spec's feature, record results in `docs/tests/TEST-REPORT-SPEC-NNN.md`,
 and set the spec's `implementation_status: tested` only once everything
 passes.
 </objective>

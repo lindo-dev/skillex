@@ -16,7 +16,7 @@ scan as `status.md` — run that scan, then apply this priority order:
 4. **Any of the four design docs missing or `status: draft` with empty
    sections** → suggest `/skillex-design`.
 
-5. **A use case in `USECASES.md` has no linked spec** → suggest
+5. **A feature in `FEATURES.md` has no linked spec** → suggest
    `/skillex-specify`.
 
 6. **A spec is `status: approved` and `implementation_status:
@@ -31,7 +31,7 @@ scan as `status.md` — run that scan, then apply this priority order:
    suggest `/skillex-document`.
 
 9. **Nothing pending** → say so, and ask whether the user wants to add a
-   new use case (back to `/skillex-design`'s use-case step) or consider
+   new feature (back to `/skillex-design`'s feature step) or consider
    the project done for now.
 
 Only act automatically (run the suggested skill without waiting for

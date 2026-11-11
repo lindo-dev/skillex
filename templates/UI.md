@@ -21,8 +21,8 @@ tools if the project needs them. -->
 
 ## Key Flows
 
-<!-- For each use case where the UI matters, a short description of the flow a user takes through the screens. Link back to the use case. -->
+<!-- For each feature where the UI matters, a short description of the flow a user takes through the screens. Link back to the feature. -->
 
-### Flow for UC-x: <name>
+### Flow for FEAT-x: <name>
 
 1.

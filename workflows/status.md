@@ -13,8 +13,8 @@ by reading the documents' frontmatter — never from a separate state file.
    - Context: `PROJECT.md` status, and which of its sections are still
      placeholders/deferred.
    - Design: status of each of the four design docs.
-   - Specification: count of use cases with/without a spec; count of specs
-     by `status`.
+   - Specification: count of features with/without at least one spec;
+     count of specs by `status`.
    - Implementation: count of specs by `implementation_status`.
    - Test: count of test reports by `result`.
    - **Needs attention**: every document currently `status: needs-revision`,

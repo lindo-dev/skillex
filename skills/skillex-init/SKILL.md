@@ -21,7 +21,7 @@ skill assumes this has already run.
 
 Templates to copy, referenced by the workflow above:
 @${CLAUDE_PLUGIN_ROOT}/templates/PROJECT.md
-@${CLAUDE_PLUGIN_ROOT}/templates/USECASES.md
+@${CLAUDE_PLUGIN_ROOT}/templates/FEATURES.md
 @${CLAUDE_PLUGIN_ROOT}/templates/ARCHITECTURE.md
 @${CLAUDE_PLUGIN_ROOT}/templates/UI.md
 @${CLAUDE_PLUGIN_ROOT}/templates/TEST-STRATEGY.md

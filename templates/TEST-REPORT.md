@@ -11,7 +11,7 @@ result: <!-- pass | fail | blocked, filled in once run -->
 
 ## Test Cases Executed
 
-<!-- Pull from design/TEST-STRATEGY.md the TC-* entries that verify this spec's use case; one result row each. -->
+<!-- Pull from design/TEST-STRATEGY.md the TC-* entries that verify this spec's feature; one result row each. -->
 
 | Test case | Steps | Expected | Actual | Result |
 |---|---|---|---|---|

@@ -1,6 +1,6 @@
 ---
 name: skillex-revise
-description: Reopen an earlier skillex document, change it, and flag any downstream documents (specs, test reports, use cases) that now need a second look. Use when the user wants to go back and redo/update a phase or a specific document.
+description: Reopen an earlier skillex document, change it, and flag any downstream documents (specs, test reports, features) that now need a second look. Use when the user wants to go back and redo/update a phase or a specific document.
 argument-hint: "[document name or phase]"
 allowed-tools:
   - Read

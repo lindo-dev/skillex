@@ -5,7 +5,7 @@
 This site is the living specification for <!-- project name -->, built with
 [skillex](https://github.com/) and kept in sync with the project's git
 history. Start with [Project Context](context/PROJECT.md), then
-[Design](design/USECASES.md).
+[Design](design/FEATURES.md).
 
 | Phase | Status |
 |---|---|

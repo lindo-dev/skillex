@@ -1,6 +1,6 @@
 ---
 name: skillex-design
-description: Guide the user through the Design phase (use cases, architecture, UI/UX, test strategy) producing docs/design/USECASES.md, ARCHITECTURE.md, UI.md and TEST-STRATEGY.md. Use when starting or resuming the Design phase of a skillex project.
+description: Guide the user through the Design phase (features, architecture, UI/UX, test strategy) producing docs/design/FEATURES.md, ARCHITECTURE.md, UI.md and TEST-STRATEGY.md. Use when starting or resuming the Design phase of a skillex project.
 allowed-tools:
   - Read
   - Write
@@ -14,9 +14,9 @@ allowed-tools:
 
 <objective>
 Produce the four Design-phase documents, building on an already-filled-in
-`docs/context/PROJECT.md`: use cases at headline level, architecture
+`docs/context/PROJECT.md`: features at headline level, architecture
 decisions and chosen stack, UI/UX constraints and flows, and a test
-strategy with headline test cases traced to use cases.
+strategy with headline test cases traced to features.
 </objective>
 
 <execution_context>

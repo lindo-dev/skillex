@@ -20,8 +20,8 @@ those documents well and keep them consistent, not to hide them.
 | Phase | Skill | Produces |
 |---|---|---|
 | Project context | `/skillex-context` | `docs/context/PROJECT.md` |
-| Design | `/skillex-design` | `docs/design/USECASES.md`, `ARCHITECTURE.md`, `UI.md`, `TEST-STRATEGY.md` |
-| Specification | `/skillex-specify` | `docs/specs/SPEC-<id>-<slug>.md` (one per use case) |
+| Design | `/skillex-design` | `docs/design/FEATURES.md`, `ARCHITECTURE.md`, `UI.md`, `TEST-STRATEGY.md` |
+| Specification | `/skillex-specify` | `docs/specs/SPEC-<id>-<slug>.md` (one or more per feature) |
 | Implementation | `/skillex-implement` | code + an updated spec (`implementation_status`, trace links) |
 | Test | `/skillex-test` | `docs/tests/TEST-REPORT-<id>.md` |
 | Documentation | `/skillex-document` | `docs/guide/*` — user/developer-facing docs, wired into mkdocs nav |
@@ -37,7 +37,7 @@ Supporting skills:
 
 Every generated document carries a small YAML frontmatter block (`status`,
 `phase`, `updated`, and for specs `implementation_status` + `trace:` links
-back to the use case / architecture decision it implements). See
+back to the feature / architecture decision it implements). See
 [`references/doc-conventions.md`](references/doc-conventions.md) for the
 full schema. This frontmatter is the only "state" skillex keeps — there is
 no separate database or state file.

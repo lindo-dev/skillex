@@ -21,10 +21,10 @@ updated: <!-- YYYY-MM-DD -->
 
 ## Test Cases
 
-<!-- Headline-level test cases, traced to the use case they verify. Detailed steps/assertions are written during the Test phase against the finished spec, in docs/tests/TEST-REPORT-<spec-id>.md. -->
+<!-- Headline-level test cases, traced to the feature they verify. Detailed steps/assertions are written during the Test phase against the finished spec, in docs/tests/TEST-REPORT-<spec-id>.md. -->
 
 ### TC-1: <name>
 
-- **Verifies:** <!-- design/USECASES.md#uc-x -->
+- **Verifies:** <!-- design/FEATURES.md#feat-x -->
 - **Level:** <!-- unit | integration | e2e | manual | ... -->
 - **Summary:**

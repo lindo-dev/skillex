@@ -13,7 +13,7 @@ The user should define the stakeholders he already knows. Guide the user through
 
 Decide with the user if he also wants to define the influence of the stakeholder and his contact details
 
-Output: List of stakeholder in PROJECT.md
+Output: List of stakeholders in PROJECT.md
 ### Vision and Goals definition (define the vision of the system and also the most imortant goals)
 The user should define the vision of the system and ask if you should help him. Explain what a vision is if he wants some help and what a good vision looks like.
 
@@ -23,23 +23,34 @@ Output: Vision and Goals in PROJECT.MD
 ### Constraint definition (define technical, organisation, legal, budget, time constarints)
 Ask the user for constraints he already knows. Suggest further categories or detailed constraints if he misses some. Challenge constraints that might be negotiable.
 
+Output: Constraints in PROJECT.MD
 ### Up-/Downstream Systems/Interfaces definition (define other systems this system will interact with)
-lets start with the first phase
-## Design --> USECASES.md, ARCHITECTURE.md, UI.md
-### Use-Case design (define Use-Cases on headline level with summary)
-### Architecture design (define architectural decisions and constraints and define technology and frameworks)
-### UI/UX design (define UI/UX constrains and guidelines)
-### Test design (define test steps and phases)
-## Specification
-lets start with the first phase
-## Implementation
-lets start with the first phase
-## Test
-lets start with the first phase
+The user should provide a list of systems that will interact with the new system. It can be an up- or downstream system with any kind of interface (file, webservice, ...). You can suggest some typical systems in the corresponding industry.
 
+Output: Interfaces to Up-/Downstream systems in PROJECT.MD
+### Quality Requirements
+The user should provide a list of all quality requirements he already knows. Challenge them if they are fixed or can be negotiated.
+
+Output: Quality Requirements list in PROJECT.MD
+## Design
+Output: FEATURES.md, ARCHITECTURE.md, UI.md
+### Feature design
+Ask the user for the required features of the system. A feature can bundle different use cases. The user should provide the headline/title of a function and a short description. It doesn't have to be the complete set of features. This phase can be called repeatedly to add new use cases, edit or delete them. Challenge the features if they are necessary to achieve the goal or if they can be handled outside of the system more easyly.
+
+It is important that the features have the same granularity. An example would be user management, reporting, contract creation, recipe management.
+
+Output: Features with id, headline and summary in FEATURES.md
+### Architecture design
+Ask the user for architectural decisions (e. g. layered architecture) and constraints (e. g. everything encrypted) he already knows. If he wants some help you can check the information in the other documents to check if architectural constraints/decisions should be added. Challenge them if they meet the information of the other documents and if they are fixed or negotiable.
+
+After the decisions and constraint discussion ask the user for prefered technical solutions (e. g. framework, programming language). If he doesn't provide anything or some frameworks or technical solutions are missing do a research and suggest them.
+
+Output: Architectural Decisions and Constraints and Technical Solutions in ARCHITECTURE.md
+### UI/UX design
+### Test design
+## Specification
+## Implementation
+## Test
 # Formats
-The output and results of the phases should be stored in markdown files.
 # Version control
-The output and results are stores in git in the project folder.
 # Representaion
-The ourput and results can be viewed and navigated on mkdocs.

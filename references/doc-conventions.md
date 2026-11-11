@@ -23,7 +23,7 @@ Specs (`docs/specs/SPEC-*.md`) carry two additional fields:
 ```yaml
 implementation_status: not-started   # not-started | in-progress | implemented | tested
 trace:                                # anchors this spec depends on
-  - design/USECASES.md#uc-3
+  - design/FEATURES.md#feat-3
   - design/ARCHITECTURE.md#module-auth
 ```
 
@@ -40,22 +40,22 @@ document is in the wrong phase, not a reason to add a new status.
 
 ## IDs and anchors
 
-- Use cases: `UC-1`, `UC-2`, ... as `## UC-1: <name>` headings in `USECASES.md`. The anchor is `#uc-1`.
+- Features: `FEAT-1`, `FEAT-2`, ... as `## FEAT-1: <name>` headings in `FEATURES.md`. The anchor is `#feat-1`.
 - Architecture decisions: `## AD-1: <name>` headings in `ARCHITECTURE.md`, modules as `## module-<slug>`.
 - Specs: `SPEC-001`, `SPEC-002`, ... zero-padded to 3 digits, file name `SPEC-<id>-<slug>.md`.
 - Test cases: `TC-1`, `TC-2`, ... inside `TEST-STRATEGY.md`; test reports are named `TEST-REPORT-<spec-id>.md`.
 
-IDs are never reused and never renumbered, even if a use case or spec is
+IDs are never reused and never renumbered, even if a feature or spec is
 dropped — mark it `status: dropped` instead, so trace links elsewhere never
 go stale silently.
 
 ## Trace links
 
 A `trace:` entry is a path relative to `docs/`, optionally with a `#anchor`.
-Links only ever point "backward" (specs point to use cases/architecture,
+Links only ever point "backward" (specs point to features/architecture,
 test reports point to specs) — never forward. This makes impact analysis a
-plain-text search: to find what depends on `USECASES.md#uc-3`, grep `docs/`
-for the string `USECASES.md#uc-3`.
+plain-text search: to find what depends on `FEATURES.md#feat-3`, grep `docs/`
+for the string `FEATURES.md#feat-3`.
 
 ## Propagating a revision
 

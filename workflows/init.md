@@ -28,7 +28,7 @@ will be developed with skillex.
    everything else as the template's placeholders — `/skillex-context` and
    `/skillex-design` fill in the actual content:
    - `templates/PROJECT.md` → `docs/context/PROJECT.md`
-   - `templates/USECASES.md` → `docs/design/USECASES.md`
+   - `templates/FEATURES.md` → `docs/design/FEATURES.md`
    - `templates/ARCHITECTURE.md` → `docs/design/ARCHITECTURE.md`
    - `templates/UI.md` → `docs/design/UI.md`
    - `templates/TEST-STRATEGY.md` → `docs/design/TEST-STRATEGY.md`

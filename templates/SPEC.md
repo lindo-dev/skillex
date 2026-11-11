@@ -5,10 +5,10 @@ status: draft
 implementation_status: not-started
 updated: <!-- YYYY-MM-DD -->
 trace:
-  - design/USECASES.md#uc-<!-- n -->
+  - design/FEATURES.md#feat-<!-- n -->
 ---
 
-# SPEC-<!-- NNN -->: <!-- title, matches the use case name -->
+# SPEC-<!-- NNN -->: <!-- title, matches the feature or the specific behavior it covers -->
 
 ## Summary
 
@@ -23,7 +23,7 @@ trace:
 ## Behavior
 
 <!-- The detailed flow: inputs, steps, branches, error cases. This is the
-level of detail USECASES.md deliberately left out. -->
+level of detail FEATURES.md deliberately left out. -->
 
 ## Data
 

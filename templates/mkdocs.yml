@@ -22,7 +22,7 @@ nav:
   - Context:
       - Project: context/PROJECT.md
   - Design:
-      - Use Cases: design/USECASES.md
+      - Features: design/FEATURES.md
       - Architecture: design/ARCHITECTURE.md
       - UI/UX: design/UI.md
       - Test Strategy: design/TEST-STRATEGY.md
