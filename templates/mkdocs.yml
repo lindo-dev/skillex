@@ -25,7 +25,7 @@ nav:
       - Features: design/FEATURES.md
       - Architecture: design/ARCHITECTURE.md
       - UI/UX: design/UI.md
-      - Test Strategy: design/TEST-STRATEGY.md
+      - Test Strategy: design/TEST.md
   - Specs: []
   - Tests: []
   - Guide: []

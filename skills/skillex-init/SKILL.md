@@ -24,7 +24,7 @@ Templates to copy, referenced by the workflow above:
 @${CLAUDE_PLUGIN_ROOT}/templates/FEATURES.md
 @${CLAUDE_PLUGIN_ROOT}/templates/ARCHITECTURE.md
 @${CLAUDE_PLUGIN_ROOT}/templates/UI.md
-@${CLAUDE_PLUGIN_ROOT}/templates/TEST-STRATEGY.md
+@${CLAUDE_PLUGIN_ROOT}/templates/TEST.md
 @${CLAUDE_PLUGIN_ROOT}/templates/index.md
 @${CLAUDE_PLUGIN_ROOT}/templates/mkdocs.yml
 </execution_context>

@@ -31,7 +31,7 @@ will be developed with skillex.
    - `templates/FEATURES.md` → `docs/design/FEATURES.md`
    - `templates/ARCHITECTURE.md` → `docs/design/ARCHITECTURE.md`
    - `templates/UI.md` → `docs/design/UI.md`
-   - `templates/TEST-STRATEGY.md` → `docs/design/TEST-STRATEGY.md`
+   - `templates/TEST.md` → `docs/design/TEST.md`
    - `templates/index.md` → `docs/index.md`
 
 5. **Copy `templates/mkdocs.yml`** to the project root as `mkdocs.yml`,

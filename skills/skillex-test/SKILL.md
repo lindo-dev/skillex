@@ -15,7 +15,7 @@ allowed-tools:
 <arguments>$ARGUMENTS</arguments>
 
 <objective>
-Execute the test cases from `docs/design/TEST-STRATEGY.md` that verify a
+Execute the test cases from `docs/design/TEST.md` that verify a
 spec's feature, record results in `docs/tests/TEST-REPORT-SPEC-NNN.md`,
 and set the spec's `implementation_status: tested` only once everything
 passes.

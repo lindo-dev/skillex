@@ -43,7 +43,7 @@ document is in the wrong phase, not a reason to add a new status.
 - Features: `FEAT-1`, `FEAT-2`, ... as `## FEAT-1: <name>` headings in `FEATURES.md`. The anchor is `#feat-1`.
 - Architecture decisions: `## AD-1: <name>` headings in `ARCHITECTURE.md`, modules as `## module-<slug>`.
 - Specs: `SPEC-001`, `SPEC-002`, ... zero-padded to 3 digits, file name `SPEC-<id>-<slug>.md`.
-- Test cases: `TC-1`, `TC-2`, ... inside `TEST-STRATEGY.md`; test reports are named `TEST-REPORT-<spec-id>.md`.
+- Test cases: `TC-1`, `TC-2`, ... inside `TEST.md`; test reports are named `TEST-REPORT-<spec-id>.md`.
 
 IDs are never reused and never renumbered, even if a feature or spec is
 dropped — mark it `status: dropped` instead, so trace links elsewhere never

@@ -1,7 +1,7 @@
 # Workflow: Design
 
 Goal: produce `docs/design/FEATURES.md`, `ARCHITECTURE.md`, `UI.md`, and
-`TEST-STRATEGY.md`. Requires `docs/context/PROJECT.md` to have at least a
+`TEST.md`. Requires `docs/context/PROJECT.md` to have at least a
 Vision and Goals filled in — if it doesn't, stop and point the user at
 `/skillex-context` first.
 
@@ -87,7 +87,7 @@ or what **writes** the tests (hand-written vs. generated/scaffolded) and
 who or what **runs** them (automated in CI/locally vs. a real person
 walking through manual/exploratory steps) — these don't have to match (a
 hand-written test can still run automatically, and vice versa). Record
-both in `TEST-STRATEGY.md`'s table rather than collapsing them into a
+both in `TEST.md`'s table rather than collapsing them into a
 single "owner".
 
 For each feature, define at least one headline `TC-n` test case tracing to

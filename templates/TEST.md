@@ -1,5 +1,5 @@
 ---
-id: TEST-STRATEGY
+id: TEST
 phase: design
 status: draft
 updated: <!-- YYYY-MM-DD -->

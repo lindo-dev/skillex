@@ -1,6 +1,6 @@
 # Workflow: Test
 
-Goal: verify an implemented spec against the test cases `TEST-STRATEGY.md`
+Goal: verify an implemented spec against the test cases `TEST.md`
 defined for its feature, and record the outcome.
 
 ## Steps
@@ -9,7 +9,7 @@ defined for its feature, and record the outcome.
    (not yet `tested`). Ask which to test now if more than one qualifies.
 
 2. **Gather the relevant test cases**: find `TC-n` entries in
-   `docs/design/TEST-STRATEGY.md` whose `verifies:` points at this spec's
+   `docs/design/TEST.md` whose `verifies:` points at this spec's
    feature.
 
 3. **Create or update** `docs/tests/TEST-REPORT-SPEC-NNN.md` from

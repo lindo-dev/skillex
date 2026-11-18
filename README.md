@@ -20,7 +20,7 @@ those documents well and keep them consistent, not to hide them.
 | Phase | Skill | Produces |
 |---|---|---|
 | Project context | `/skillex-context` | `docs/context/PROJECT.md` |
-| Design | `/skillex-design` | `docs/design/FEATURES.md`, `ARCHITECTURE.md`, `UI.md`, `TEST-STRATEGY.md` |
+| Design | `/skillex-design` | `docs/design/FEATURES.md`, `ARCHITECTURE.md`, `UI.md`, `TEST.md` |
 | Specification | `/skillex-specify` | `docs/specs/SPEC-<id>-<slug>.md` (one or more per feature) |
 | Implementation | `/skillex-implement` | code + an updated spec (`implementation_status`, trace links) |
 | Test | `/skillex-test` | `docs/tests/TEST-REPORT-<id>.md` |

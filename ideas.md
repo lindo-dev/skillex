@@ -1,6 +1,8 @@
 # Description
 The skill set "skillex" should lead a user trough a set of phases to develop a software system. The phases have different steps and each phase has result documents which are input for other phases. It is also possible to go back and redo a prior phase.
 
+The files PROJECT.md, FEATURES.md, ARCHITECTURE.md, UI.md, TEST.md are the foundation for the later phases and are the guardrales for later phase like specification, implementation, test and deployment.
+
 # Phases
 ## Project context
 Output: PROJECT.md (create template)
@@ -33,7 +35,7 @@ The user should provide a list of all quality requirements he already knows. Cha
 
 Output: Quality Requirements list in PROJECT.MD
 ## Design
-Output: FEATURES.md, ARCHITECTURE.md, UI.md
+Output: FEATURES.md, ARCHITECTURE.md, UI.md, TEST.md
 ### Feature design
 Ask the user for the required features of the system. A feature can bundle different use cases. The user should provide the headline/title of a function and a short description. It doesn't have to be the complete set of features. This phase can be called repeatedly to add new use cases, edit or delete them. Challenge the features if they are necessary to achieve the goal or if they can be handled outside of the system more easyly.
 
@@ -51,7 +53,9 @@ The user should provide a list of UI/UX decisions and guidelines that have to be
 
 Output: UI/UX decisions and guidelines in UI.md
 ### Test design
-Ask the user which test concept he has in his mind. Which tests should be automatically written, which are automatically executed and which are done by a real peron.
+Ask the user which test concept he has in his mind. Which tests should be automatically written and executed and which are done by a real people.
+
+Output: Test structure and constraints in TEST.md
 ## Specification
 ## Implementation
 ## Test
