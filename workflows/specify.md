@@ -95,6 +95,12 @@ it with the user: show them the revision note left on the spec, ask how the
 upstream change affects this spec's content, update accordingly, clear the
 note, and set `status` back to `approved` once confirmed.
 
+If the spec's `implementation_status` was already `implemented` or
+`tested`, and the change actually affects behavior/data/state (not just
+wording), set it back to `in-progress` — the existing code no longer
+necessarily matches, and `/skillex-implement` picks up
+`needs-revision`/`in-progress` specs as "to adapt".
+
 ## Wrap-up
 
 Suggest `/skillex-implement` as the next step once at least one spec is

@@ -88,6 +88,9 @@ table of states:
 
 
 ## Implementation
+Show a list of use cases that can be implemented (new) or adapted (existing). The user should select one or more of the use cases and then the ai should create a plan to implemenet it. After creating the plan the user can execute the plan and the ai will execute the plan (implement it). Check if it can be build with the build system and all tests passes.
+
+Output: Code that can executed 
 ## Test
 # Formats
 # Version control
@@ -99,5 +102,7 @@ table of states:
 * after editing the summary the new summary should be displayed to reasses it
 * Slice the design steps
 * define some standard for the phases like test (test phases, quality goals, quality standards), architecture (arc42 ...)
+* define templates and standards like Use-Case (cockburn *hihi* or adr's)
 * enforece RE good practices (source, tracablity, IDs, versions, ..., glossary)
 * link to upper element (Test Case --> Use-Case --> Feature --> Goal)
+* deployment is missing for example
