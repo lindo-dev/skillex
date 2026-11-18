@@ -9,11 +9,11 @@ updated: <!-- YYYY-MM-DD -->
 
 ## Test Levels
 
-<!-- Which levels apply to this project (unit, integration, end-to-end, manual exploratory, performance, security, ...) and what each level is responsible for catching. -->
+<!-- Which levels apply to this project (unit, integration, end-to-end, manual exploratory, performance, security, ...) and what each level is responsible for catching. "Written by" and "Run by" are independent — a hand-written test can still run automatically, and vice versa. -->
 
-| Level | Scope | Tooling | Owner |
-|---|---|---|---|
-| | | | |
+| Level | Scope | Tooling | Written by | Run by |
+|---|---|---|---|---|
+| | | | | |
 
 ## Entry / Exit Criteria
 

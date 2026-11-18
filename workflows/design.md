@@ -61,10 +61,16 @@ belongs to.
 ## 3. UI/UX design
 
 Ask about UI/UX constraints and guidelines: platform(s), accessibility
-target, branding/design-system to reuse, tone. This phase defines
-constraints the Implementation phase must honor — it is not a substitute
-for actual mockups if the project needs them; say so if the user starts
-asking for pixel-level design.
+target, branding/design-system to reuse, tone, and the UI's general
+behavior (e.g. responsiveness, navigation patterns, how errors/feedback
+are shown). This phase defines constraints the Implementation phase must
+honor — it is not a substitute for actual mockups if the project needs
+them; say so if the user starts asking for pixel-level design.
+
+Check what the user gives you against `ARCHITECTURE.md`'s decisions and
+constraints — flag anything that conflicts (e.g. a guideline assuming a
+capability the architecture doesn't provide) rather than writing it down
+silently.
 
 For features where the UI matters, capture the flow at a step-list level
 (screens/states the user moves through), linked back to the `FEAT-n` id.
@@ -72,9 +78,17 @@ For features where the UI matters, capture the flow at a step-list level
 ## 4. Test design
 
 Ask what test levels apply (unit, integration, e2e, manual exploratory,
-performance, security, ...) and what tooling/ownership applies to each —
-use `ARCHITECTURE.md`'s stack to suggest sensible defaults for the chosen
-technology rather than asking from a blank slate.
+performance, security, ...) — use `ARCHITECTURE.md`'s stack to suggest
+sensible defaults for the chosen technology rather than asking from a
+blank slate.
+
+For each level, ask the user's test concept along two separate axes: who
+or what **writes** the tests (hand-written vs. generated/scaffolded) and
+who or what **runs** them (automated in CI/locally vs. a real person
+walking through manual/exploratory steps) — these don't have to match (a
+hand-written test can still run automatically, and vice versa). Record
+both in `TEST-STRATEGY.md`'s table rather than collapsing them into a
+single "owner".
 
 For each feature, define at least one headline `TC-n` test case tracing to
 it (`verifies: design/FEATURES.md#feat-n`). Detailed steps/assertions are

@@ -47,7 +47,11 @@ After the decisions and constraint discussion ask the user for prefered technica
 
 Output: Architectural Decisions and Constraints and Technical Solutions in ARCHITECTURE.md
 ### UI/UX design
+The user should provide a list of UI/UX decisions and guidelines that have to be taken into account for the development steps. Ask for general bahaviour of the UI. CHeck the input against the architectural decisiouns.
+
+Output: UI/UX decisions and guidelines in UI.md
 ### Test design
+Ask the user which test concept he has in his mind. Which tests should be automatically written, which are automatically executed and which are done by a real peron.
 ## Specification
 ## Implementation
 ## Test
