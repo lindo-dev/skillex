@@ -26,7 +26,10 @@ workflow follows.
 5. **Find what depends on it.** Search `docs/` for every file referencing
    this document's path or any of its anchors (e.g. grep for
    `design/ARCHITECTURE.md#module-auth`). This includes:
-   - Specs that `trace:` to it
+   - Specs that `trace:` to it (including specs that `trace:` to a
+     `DATA-*.md`/`SM-*.md` file that itself changed)
+   - Data class/state-machine files whose `used_by` lists a spec that
+     changed in a way that affects the class/state shape
    - Test reports that `trace:` to an affected spec
    - `FEATURES.md` entries, if `ARCHITECTURE.md` or `UI.md` changed in a
      way that affects a feature's assumptions

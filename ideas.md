@@ -57,8 +57,47 @@ Ask the user which test concept he has in his mind. Which tests should be automa
 
 Output: Test structure and constraints in TEST.md
 ## Specification
+The specification phase consists of defining use cases, the data model as classes and the state of a system or system component. Ask the user what he wants to specify. Ask for the use case(s) and derife the data model and state machine from it. Ask also to which feature this use case belongs. Each use case, data class and state machine has its own file and is linked in the other files. So no dead ends.
+
+Use-Case:
+
+Title
+Summary
+Reference to feature in FEATURE.md
+Precondition
+Steps
+Postconditions
+
+Data (as classes):
+Title
+Table of attributes:
+* name
+* constraints (length, min, max, ...)
+* datatype (reference if its not a basic type; maybe also link to statemachine)
+* cardinality
+
+Statemachine:
+
+create diagramm (mermaid)
+
+name
+table of states:
+* name
+* from (from which states is this state reachable)
+* to (which states can be reached from this state)
+
+
 ## Implementation
 ## Test
 # Formats
 # Version control
 # Representaion
+
+# Notes (please ignore it claude)
+* define for claude how the overall process works
+* add more guidance, substeps and what is included in a step and what is not included
+* after editing the summary the new summary should be displayed to reasses it
+* Slice the design steps
+* define some standard for the phases like test (test phases, quality goals, quality standards), architecture (arc42 ...)
+* enforece RE good practices (source, tracablity, IDs, versions, ..., glossary)
+* link to upper element (Test Case --> Use-Case --> Feature --> Goal)

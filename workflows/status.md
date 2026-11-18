@@ -7,6 +7,7 @@ by reading the documents' frontmatter — never from a separate state file.
 
 1. **Scan `docs/`** and read every managed document's frontmatter
    (`context/PROJECT.md`, `design/*.md`, `specs/SPEC-*.md`,
+   `specs/data/DATA-*.md`, `specs/statemachines/SM-*.md`,
    `tests/TEST-REPORT-*.md`).
 
 2. **Build a summary**:
@@ -14,7 +15,8 @@ by reading the documents' frontmatter — never from a separate state file.
      placeholders/deferred.
    - Design: status of each of the four design docs.
    - Specification: count of features with/without at least one spec;
-     count of specs by `status`.
+     count of specs by `status`; count of data classes and state machines
+     by `status`.
    - Implementation: count of specs by `implementation_status`.
    - Test: count of test reports by `result`.
    - **Needs attention**: every document currently `status: needs-revision`,

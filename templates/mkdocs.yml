@@ -26,6 +26,9 @@ nav:
       - Architecture: design/ARCHITECTURE.md
       - UI/UX: design/UI.md
       - Test Strategy: design/TEST.md
-  - Specs: []
+  - Specs:
+      - Use Cases: []
+      - Data Model: []
+      - State Machines: []
   - Tests: []
   - Guide: []

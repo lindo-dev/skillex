@@ -14,9 +14,9 @@ that path/anchor, and flag each one — per
 
 <approach>
 1. Grep `docs/` for the literal path (and each changed anchor) you were
-   given — specs' `trace:` frontmatter, test reports' `trace:`
-   frontmatter, and `FEATURES.md`'s feature entries are the expected hit
-   types.
+   given — specs' `trace:` frontmatter, data class/state-machine files'
+   `used_by` frontmatter, test reports' `trace:` frontmatter, and
+   `FEATURES.md`'s feature entries are the expected hit types.
 2. For each match, open the file:
    - Set `status: needs-revision` in its frontmatter.
    - Append (don't replace existing content) a `## Revision notes`

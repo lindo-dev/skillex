@@ -21,7 +21,7 @@ those documents well and keep them consistent, not to hide them.
 |---|---|---|
 | Project context | `/skillex-context` | `docs/context/PROJECT.md` |
 | Design | `/skillex-design` | `docs/design/FEATURES.md`, `ARCHITECTURE.md`, `UI.md`, `TEST.md` |
-| Specification | `/skillex-specify` | `docs/specs/SPEC-<id>-<slug>.md` (one or more per feature) |
+| Specification | `/skillex-specify` | `docs/specs/SPEC-<id>-<slug>.md` (one or more per feature), each cross-linked to its `docs/specs/data/DATA-<id>-<slug>.md` classes and, if relevant, a `docs/specs/statemachines/SM-<id>-<slug>.md` |
 | Implementation | `/skillex-implement` | code + an updated spec (`implementation_status`, trace links) |
 | Test | `/skillex-test` | `docs/tests/TEST-REPORT-<id>.md` |
 | Documentation | `/skillex-document` | `docs/guide/*` — user/developer-facing docs, wired into mkdocs nav |

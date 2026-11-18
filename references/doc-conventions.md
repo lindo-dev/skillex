@@ -35,6 +35,19 @@ trace:
 result: pass   # pass | fail | blocked
 ```
 
+Data classes (`docs/specs/data/DATA-*.md`) and state machines
+(`docs/specs/statemachines/SM-*.md`) carry:
+
+```yaml
+used_by:                              # specs that reference this class/state machine
+  - specs/SPEC-003-login.md
+```
+
+`used_by` is forward-pointing and purely informational, for navigation —
+unlike `trace:` below it isn't searched by `/skillex-revise`'s
+dependent-finder. A spec's own `trace:` list (see below) is what makes the
+dependency on a class or state machine discoverable.
+
 Do not invent new status vocab. If a value doesn't fit, it's a sign the
 document is in the wrong phase, not a reason to add a new status.
 
@@ -42,7 +55,9 @@ document is in the wrong phase, not a reason to add a new status.
 
 - Features: `FEAT-1`, `FEAT-2`, ... as `## FEAT-1: <name>` headings in `FEATURES.md`. The anchor is `#feat-1`.
 - Architecture decisions: `## AD-1: <name>` headings in `ARCHITECTURE.md`, modules as `## module-<slug>`.
-- Specs: `SPEC-001`, `SPEC-002`, ... zero-padded to 3 digits, file name `SPEC-<id>-<slug>.md`.
+- Specs (use cases): `SPEC-001`, `SPEC-002`, ... zero-padded to 3 digits, file name `SPEC-<id>-<slug>.md`.
+- Data classes: `DATA-001`, `DATA-002`, ... zero-padded to 3 digits, file name `DATA-<id>-<slug>.md` in `docs/specs/data/`.
+- State machines: `SM-001`, `SM-002`, ... zero-padded to 3 digits, file name `SM-<id>-<slug>.md` in `docs/specs/statemachines/`.
 - Test cases: `TC-1`, `TC-2`, ... inside `TEST.md`; test reports are named `TEST-REPORT-<spec-id>.md`.
 
 IDs are never reused and never renumbered, even if a feature or spec is
@@ -52,10 +67,15 @@ go stale silently.
 ## Trace links
 
 A `trace:` entry is a path relative to `docs/`, optionally with a `#anchor`.
-Links only ever point "backward" (specs point to features/architecture,
-test reports point to specs) — never forward. This makes impact analysis a
-plain-text search: to find what depends on `FEATURES.md#feat-3`, grep `docs/`
-for the string `FEATURES.md#feat-3`.
+Links only ever point "backward" (specs point to features/architecture/data
+classes/state machines, test reports point to specs) — never forward. This
+makes impact analysis a plain-text search: to find what depends on
+`FEATURES.md#feat-3`, grep `docs/` for the string `FEATURES.md#feat-3`.
+
+A spec's `trace:` list isn't limited to its feature — it also includes any
+`specs/data/DATA-*.md` or `specs/statemachines/SM-*.md` files its use case
+depends on, so revising a class or state machine flags every spec built on
+it (see "Propagating a revision" below).
 
 ## Propagating a revision
 
