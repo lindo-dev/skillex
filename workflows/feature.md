@@ -52,8 +52,5 @@ the user considers the feature list complete enough for now, or leave
 `draft` if they expect to come back and add more. Commit with message
 `docs(feature): add feature(s) to FEATURES.md`.
 
-Architecture, UI/UX, and QA (the rest of Design), plus Specification,
-Implementation, Test, and Documentation, are not yet implemented in
-skillex. Tell the user they can run `/skillex-feature` again any time to
-add more, and that further phases will be added later — don't suggest a
-skill that doesn't exist.
+Suggest `/skillex-design` as the next step, and mention the user can run
+`/skillex-feature` again any time to add more features.

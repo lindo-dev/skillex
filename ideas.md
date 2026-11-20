@@ -114,11 +114,51 @@ Ask the user for a feature he wants to have in the system. It should be a coarse
 ## Output
 * Feature list in FEATURES.md
 
-## Design (ignore)
+## Design
+
+### Input
+* config.yaml
+* PROJECT.md
+* ARCHITECTURE.md
+* UI.md
+* FEATURES.md
+* QA.md
+
+### Workflow
 Architecture
+
+Ask the user for the architecture he already has in his mind. Ask for architectural patterns and components. Use the arc42 template as a guideline but dont duplicate existing information in the archictural description. Challenge the ideas against the already known information from prior phases.
+
+The user can also provide technical components (frameworks, libraries, programming languages, ...) he wants to use. Also challenge this input against prior information.
+
+The goal of this step is to have a solid understanding of the future architecture of the system and also a list of technologies, libraries and frameworks to implement it. Also the other parts of the architectural work like deployment should be covered. 
+
 UI/UX
+
+Ask the user for UI/UX related information he wants to provide. Ask for overarching behaviour, style he wants to use. Challenge the ideas against the already known information from prior phases.
+
+The goal of this step is to have a solid idea of how the UI/UX in general look like and what is the default behaviour for different parts (e. g. notificaton, conform dialogues, ...)
+
 Documentation
+
+Ask the user which kind of documentation is necessary for this system. Suggest some documentation (e. g. user manual, admin manual, ...) if he needs help. Also ask for the format.
+
+The goal of this step is to have a list of documentation that needs to be created by the implementation step and quality checked in the Test/Quality/Verification phase.
+
 Test/Quality/Verification
+
+Ask the user for the test plan he already knows. The user should provide the test levels and who executes them and if they are automated or manually executed and created.
+
+Further ask the user what other parts of the system or companion parts have to be quality checked or verified.
+
+The goal of this step is to have a solid test concept that is used in the further steps and that is applicable in the project. It should also provide a list of things that should also be quality checked to avoid gaps int he qa.
+
+### Output
+* Architectural concept and Architectural/Technical decision list in ARCHITECTURE.md
+* UI/UX concept and UI/UX decision list in UI.md
+* Documentation decision list in PROJECT.md
+* Test, Quality Assurance and Verification concept in QA.md
+
 ## Specification (ignore)
 ## Implementation (ignore)
 ## Test/Verification (ignore)

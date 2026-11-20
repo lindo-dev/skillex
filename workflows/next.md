@@ -19,10 +19,13 @@ scan as `status.md`, then applies this priority order:
 5. **`FEATURES.md` has no `FEAT-*` entries yet** → suggest
    `/skillex-feature`.
 
-6. **Everything above is clear** → say so plainly: Context and at least
-   one feature are in place, and the Architecture/UI/QA (rest of Design),
-   Specification, Implementation, Test, and Documentation phases that
-   would come next aren't implemented in skillex yet. Mention that
+6. **`ARCHITECTURE.md`, `UI.md`, `PROJECT.md`'s Documentation section, or
+   `QA.md`'s Test/Verification Concept sections are missing or still
+   placeholders and not explicitly deferred** → suggest `/skillex-design`.
+
+7. **Everything above is clear** → say so plainly: Context, Feature, and
+   Design are in place, and the Specification/Implementation/Test phases
+   that would come next aren't implemented in skillex yet. Mention that
    `/skillex-feature` can be run again any time to add more features.
    Don't suggest a skill that doesn't exist.
 

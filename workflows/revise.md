@@ -16,9 +16,9 @@ workflow follows.
    should drive the conversation, not a blank re-interview.
 
 3. **Re-open the relevant interview.** Reuse the questioning approach from
-   that section's own workflow (`idea.md`, `context.md`, or `feature.md`)
-   for just the parts that need to change — don't re-ask settled sections
-   that aren't affected.
+   that section's own workflow (`idea.md`, `context.md`, `feature.md`, or
+   `design.md`) for just the parts that need to change — don't re-ask
+   settled sections that aren't affected.
 
 4. **Apply the change**, bump `updated`, and clear any `## Revision notes`
    section once addressed. Set `status: approved` once the user confirms,
@@ -26,12 +26,12 @@ workflow follows.
 
 5. **Find what depends on it.** Use the `skillex-consistency-checker` agent
    to search `docs/` for every file referencing the changed section's
-   anchor (e.g. `context/PROJECT.md#vision` or `#goals`). `FEATURES.md` is
-   a real, likely dependent of `PROJECT.md`'s Goals/Vision (each feature is
-   checked against them) — expect it to turn up revising those. `design/
-   ARCHITECTURE.md`, `UI.md`, and `QA.md` remain empty placeholders until
-   their phase is implemented, so finding nothing there is expected, not a
-   failure.
+   anchor (e.g. `context/PROJECT.md#vision`, `#goals`, or a `FEAT-<n>`).
+   Likely dependents: `FEATURES.md` on `PROJECT.md`'s Goals/Vision;
+   `ARCHITECTURE.md`/`UI.md` on `PROJECT.md` and on `FEATURES.md`'s
+   `FEAT-*` entries (via Key Flows); `QA.md`'s Test/Verification Concept on
+   `FEATURES.md`. `QA.md`'s Feature Requirements section stays an empty
+   placeholder until Specification is implemented.
 
 6. **Flag each dependent document**: set its `status: needs-revision` and
    append a `## Revision notes` section with one line naming what changed

@@ -14,9 +14,11 @@ by reading the documents' frontmatter — never from a separate state file.
      Vision, Goals, Constraints, Stakeholders, Interfaces) are still
      placeholders/deferred.
    - Feature: `FEATURES.md` status and count of `FEAT-*` entries.
-   - Design: existence/status of `ARCHITECTURE.md`, `UI.md`, `QA.md` —
-     note plainly that the phase which fills these in isn't implemented
-     yet, so "draft with empty sections" is expected, not a problem to
+   - Design: status of `ARCHITECTURE.md` (count of `AD-*`/modules), `UI.md`,
+     `PROJECT.md`'s Documentation table, and `QA.md`'s Test/Verification
+     Concept sections. `QA.md`'s Feature Requirements section stays a
+     placeholder — note plainly that Specification (which fills it in)
+     isn't implemented yet, so empty there is expected, not a problem to
      flag.
    - **Needs attention**: every document currently `status: needs-revision`,
      with its revision note — surface this prominently, it's the thing

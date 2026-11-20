@@ -34,10 +34,6 @@ against yet, though the user can insist on proceeding anyway.
 
 Otherwise follow the feature workflow end to end: one feature at a time,
 confirming content with the user before writing it, looping until the
-user says they're done. Commit when done.
-
-Architecture, UI/UX, and QA (the rest of Design), plus Specification,
-Implementation, Test, and Documentation, are not yet implemented in
-skillex — say so plainly once the user is done adding features for now,
-rather than suggesting a skill that doesn't exist.
+user says they're done. Commit when done, and suggest `/skillex-design`
+as the next step.
 </process>

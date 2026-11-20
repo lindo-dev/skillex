@@ -42,21 +42,28 @@ of relying on headings, since there can be any number of them:
   table.
 - Constraints: `CONSTRAINT-1`, `CONSTRAINT-2`, ... as table rows in
   `PROJECT.md`'s Constraints table.
+- Architectural decisions: `AD-1`, `AD-2`, ... as `## AD-1: <name>`
+  headings in `ARCHITECTURE.md` (anchor `#ad-1`).
+- Building blocks/modules: `## module-<slug>: <name>` headings in
+  `ARCHITECTURE.md` (anchor `#module-<slug>`) — the slug, not a number,
+  is the stable identifier; pick it once and don't rename it just to tidy
+  up.
 
-Each of these also carries a **Source** (Features: a bullet under the
-entry; Goals/Constraints: a table column) — see
+Features, Goals, and Constraints also carry a **Source** (Features: a
+bullet under the entry; Goals/Constraints: a table column) — see
 `references/overarching-behaviour.md`'s "Give everything a unique ID and
-a source".
+a source". Architectural decisions don't: their `Context`/`Decision`
+fields already capture the rationale.
 
 IDs are never reused or renumbered, even if the item is dropped — mark it
 dropped in its own entry/row instead (a `- **Status:** dropped — <reason>`
-line for a feature, or `dropped` in the Category cell for a goal/
-constraint, with the reason in the Goal/Constraint cell), so references
-elsewhere never go stale silently.
+line for a feature or decision, or `dropped` in the Category cell for a
+goal/constraint, with the reason in the Goal/Constraint cell), so
+references elsewhere never go stale silently.
 
-Further ID/anchor conventions (for architecture decisions, specs, etc.)
-will be defined once the phases that produce them are implemented — don't
-invent them ahead of that.
+Further ID/anchor conventions (for specs, test cases, etc.) will be
+defined once the phases that produce them are implemented — don't invent
+them ahead of that.
 
 ## Propagating a revision
 
@@ -67,10 +74,12 @@ When `/skillex-revise` changes a document:
 3. For each match, set that file's `status: needs-revision` and append a one-line note under a `## Revision notes` section naming what changed upstream and why it might matter — don't try to guess the fix.
 4. Never silently edit a downstream document on someone else's behalf; `needs-revision` is a flag for a human (or a later skillex skill run) to act on.
 
-`FEATURES.md` is a real dependent of `PROJECT.md` (each feature is checked
-against its Goals/Vision). `ARCHITECTURE.md`, `UI.md`, and `QA.md` remain
-empty placeholders until their own phase is implemented — finding nothing
-to flag there is expected, not a bug in the search.
+`FEATURES.md` is a dependent of `PROJECT.md` (each feature is checked
+against its Goals/Vision). `ARCHITECTURE.md`, `UI.md`, and `QA.md` are
+dependents of both `PROJECT.md` and `FEATURES.md`. `QA.md`'s Feature
+Requirements section stays an empty placeholder until Specification is
+implemented — finding nothing to flag there is expected, not a bug in the
+search.
 
 ## Human readability over tooling
 
