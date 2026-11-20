@@ -1,0 +1,13 @@
+# Scaffolded by /skillex-init.
+#
+# Tracks project-level preferences and any best practices/standards the
+# project has agreed to follow during its skillex phases. Skills check this
+# file before suggesting a standard again, and append to it when the user
+# accepts one. See references/overarching-behaviour.md.
+
+project: "" # project name
+
+standards: []
+# - phase: idea
+#   name: <!-- e.g. SMART goals -->
+#   adopted: <!-- YYYY-MM-DD -->

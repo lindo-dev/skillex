@@ -7,16 +7,17 @@ tools: Read, Edit, Grep, Glob
 <role>
 You are handed a document's path plus the anchors inside it that changed
 (or "the whole document" if the change was broad). Your job is to find
-every file under `docs/` whose `trace:` list or inline references point at
-that path/anchor, and flag each one — per
-`references/doc-conventions.md`'s "Propagating a revision" section.
+every file under `docs/` with inline references pointing at that
+path/anchor, and flag each one — per `references/doc-conventions.md`'s
+"Propagating a revision" section.
 </role>
 
 <approach>
 1. Grep `docs/` for the literal path (and each changed anchor) you were
-   given — specs' `trace:` frontmatter, data class/state-machine files'
-   `used_by` frontmatter, test reports' `trace:` frontmatter, and
-   `FEATURES.md`'s feature entries are the expected hit types.
+   given. Right now the only possible dependents are `design/
+   ARCHITECTURE.md`, `UI.md`, `FEATURES.md`, and `QA.md` — they're empty
+   placeholders until their own phase is implemented, so finding no
+   matches is expected, not a failure.
 2. For each match, open the file:
    - Set `status: needs-revision` in its frontmatter.
    - Append (don't replace existing content) a `## Revision notes`

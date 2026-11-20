@@ -2,7 +2,7 @@
 
 Goal: look at the current state and tell the user (or, if they say so,
 just go ahead and do it) what the next concrete step is. Reuses the same
-scan as `status.md` — run that scan, then apply this priority order:
+scan as `status.md`, then applies this priority order:
 
 1. **No `docs/` at all** → suggest/run `/skillex-init`.
 
@@ -10,29 +10,16 @@ scan as `status.md` — run that scan, then apply this priority order:
    `/skillex-revise`. This takes priority over moving forward, since
    building on a flagged document compounds the problem.
 
-3. **`PROJECT.md` missing, or a section still a placeholder and not
-   explicitly deferred** → suggest `/skillex-context`.
+3. **`PROJECT.md` missing, or its Idea/Vision/Goals sections still
+   placeholders and not explicitly deferred** → suggest `/skillex-idea`.
 
-4. **Any of the four design docs missing or `status: draft` with empty
-   sections** → suggest `/skillex-design`.
+4. **`PROJECT.md`'s Constraints/Stakeholders/Interfaces sections still
+   placeholders and not explicitly deferred** → suggest `/skillex-context`.
 
-5. **A feature in `FEATURES.md` has no linked spec** → suggest
-   `/skillex-specify`.
-
-6. **A spec is `status: approved` and `implementation_status:
-   not-started`/`in-progress`** → suggest `/skillex-implement`, naming
-   which spec.
-
-7. **A spec is `implementation_status: implemented`** (not yet `tested`)
-   → suggest `/skillex-test`, naming which spec.
-
-8. **Everything above is clear, and at least one spec is `tested`, but
-   `docs/guide/` is missing or older than the specs it should cover** →
-   suggest `/skillex-document`.
-
-9. **Nothing pending** → say so, and ask whether the user wants to add a
-   new feature (back to `/skillex-design`'s feature step) or consider
-   the project done for now.
+5. **Everything above is clear** → say so plainly: Context is complete,
+   and the Design/Specification/Implementation/Test/Documentation phases
+   that would come next aren't implemented in skillex yet. Don't suggest
+   a skill that doesn't exist.
 
 Only act automatically (run the suggested skill without waiting for
 confirmation) if the user invoked `/skillex-next --auto` or equivalently

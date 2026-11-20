@@ -8,31 +8,28 @@ workflow follows.
 ## Steps
 
 1. **Pick the document.** Ask which document to revise if not already
-   named (accept a phase name like "architecture" or a path).
+   named (accept a phase/section name like "idea" or "constraints", or a
+   path).
 
 2. **If the document is currently `needs-revision`**, show the user its
    `## Revision notes` section first — that's what triggered this and
    should drive the conversation, not a blank re-interview.
 
 3. **Re-open the relevant interview.** Reuse the questioning approach from
-   that document's own workflow (`context.md`, `design.md`, etc.) for just
-   the parts that need to change — don't re-ask settled sections that
-   aren't affected.
+   that section's own workflow (`idea.md` or `context.md`) for just the
+   parts that need to change — don't re-ask settled sections that aren't
+   affected.
 
 4. **Apply the change**, bump `updated`, and clear any `## Revision notes`
    section once addressed. Set `status: approved` once the user confirms,
    or leave `draft`/`in-review` if they want to keep iterating.
 
-5. **Find what depends on it.** Search `docs/` for every file referencing
-   this document's path or any of its anchors (e.g. grep for
-   `design/ARCHITECTURE.md#module-auth`). This includes:
-   - Specs that `trace:` to it (including specs that `trace:` to a
-     `DATA-*.md`/`SM-*.md` file that itself changed)
-   - Data class/state-machine files whose `used_by` lists a spec that
-     changed in a way that affects the class/state shape
-   - Test reports that `trace:` to an affected spec
-   - `FEATURES.md` entries, if `ARCHITECTURE.md` or `UI.md` changed in a
-     way that affects a feature's assumptions
+5. **Find what depends on it.** Use the `skillex-consistency-checker` agent
+   to search `docs/` for every file referencing the changed section's
+   anchor (e.g. `context/PROJECT.md#vision`). Right now that's only
+   `design/ARCHITECTURE.md`, `UI.md`, `FEATURES.md`, and `QA.md` — they're
+   placeholders until their phase is implemented, so there may be nothing
+   to flag yet; that's expected, not a failure.
 
 6. **Flag each dependent document**: set its `status: needs-revision` and
    append a `## Revision notes` section with one line naming what changed
@@ -44,7 +41,6 @@ workflow follows.
 
 ## Chaining
 
-If the user wants to resolve a flagged dependent immediately, continue:
-for a spec, hand off to `specify.md`'s "Resolving `needs-revision`"
-section; for a test report, re-run `test.md`. Otherwise, mention that
-`/skillex-status` will list everything still flagged.
+If the user wants to resolve a flagged dependent immediately and a skill
+for its phase exists, continue into that skill's workflow. Otherwise,
+mention that `/skillex-status` will list everything still flagged.

@@ -1,6 +1,6 @@
 ---
 name: skillex-status
-description: Show the current status of a skillex project — phase/document status, spec and test progress, and anything flagged needs-revision — derived purely from the docs' frontmatter. Use when the user asks for project status, progress, or "where are we".
+description: Show the current status of a skillex project — phase/document status and anything flagged needs-revision — derived purely from the docs' frontmatter. Use when the user asks for project status, progress, or "where are we".
 allowed-tools:
   - Read
   - Edit

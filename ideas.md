@@ -1,3 +1,114 @@
+# Summary
+Skillex is an agentic software development framework. It defines an iterative and incremental process and artifacts for software development projects.
+
+# Convered Topics
+* Context
+* Architecture
+* UI/UX
+* Requirements
+* Implementation
+* Test/Quality/Verification
+* Documentation
+
+# Artifacts
+## config.yaml
+* Project configuration and preferences
+## PROJECT.md
+* Project description
+* Context description
+* Documentation concept
+## ARCHITECTURE.md
+* Architecture definition
+## UI.md
+* UI/UX definitions
+## FEATURES.md
+* Feature definition (coarse grained requirements)
+## QA.md
+* Quality assured artifacts
+* Test conecpt
+* Verification concep
+* Feature Requirements (fine grained requirements)
+
+# Process
+## Project init
+### Workflow
+* init git
+* init mkdocs
+* create files and folders
+### Output
+* config.yaml
+* PROJECT.md
+* ARCHITECTURE.md
+* UI.md
+* FEATURES.md
+* QA.md
+* mkdocs installation for the project
+
+## Project idea
+This skill (step) should help the user to explain and challenge his idea and what vision he has and which goals have to be reached. 
+### Workflow
+Idea
+
+Ask the user for the name of the project what he wants to build and what problem he wants to solve. Ask why he thinks building a own or new solution is a good idea. Challenge the input and check if there are other possible solutions to solve the problem. The goal of this step is to have a solid idea and solid reasons why the effort is invested.
+
+Vision
+
+After the idea is refined ask the user for his vision. Explain what a good vision looks like and help him to define one for the project. The goal of the step is to define a real vision and not a generic statement. Challenge the vision.
+
+Goals
+
+Ask the user for the goals of the project. Explain what categories of goals are available and explain how many goals should be defined. Guide him thorugh the different categories. The goal of the step is to have three to ten solid goals that have influence on the further steps and are helpful to driver decisions later in the project.
+
+### Output
+* Idea chapter in PROJECT.md
+* Vision statement in PROJECT.md
+* Goals statement in PROJECT.md
+
+## Project context definition
+### Input
+* config.yaml
+* PROJECT.md
+* ARCHITECTURE.md
+* UI.md
+* FEATURES.md
+* QA.md
+### Workflow
+Constraints
+
+Stakeholder
+
+Interfaces
+
+### Output
+* Constraints chapter in PROJECT.md
+* Stakeholder statement in PROJECT.md
+* Interfaces statement in PROJECT.md
+## Design (ignore)
+* Features
+* Architecture
+* UI/UX
+* Documentation
+* Test/Quality/Verification
+## Specification (ignore)
+## Implementation (ignore)
+## Test/Verification (ignore)
+
+# Overarching behaviour
+* check in each step if there are some good/best practices or standards that can be used and ask the user if he wants to follow these standard (save it in the config.yaml)
+* challange input if it is not well defined or contain gaps
+* Guide the user in each step if he is not experienced
+* check lower level input against upper level input (e. g. features against goals)
+* the user should confirm the output after each step and can edit it if he is not satisfied with the result
+
+# Temnplates
+* create templates for all mentioned md files
+
+# Tools
+* mkdocs to show all md files in the project
+* git
+
+# OLD ignore it
+
 # Description
 The skill set "skillex" should lead a user trough a set of phases to develop a software system. The phases have different steps and each phase has result documents which are input for other phases. It is also possible to go back and redo a prior phase.
 

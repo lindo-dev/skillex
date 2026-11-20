@@ -6,19 +6,17 @@ by reading the documents' frontmatter — never from a separate state file.
 ## Steps
 
 1. **Scan `docs/`** and read every managed document's frontmatter
-   (`context/PROJECT.md`, `design/*.md`, `specs/SPEC-*.md`,
-   `specs/data/DATA-*.md`, `specs/statemachines/SM-*.md`,
-   `tests/TEST-REPORT-*.md`).
+   (`context/PROJECT.md`, `design/ARCHITECTURE.md`, `design/UI.md`,
+   `design/FEATURES.md`, `design/QA.md`), plus `config.yaml` if present.
 
 2. **Build a summary**:
-   - Context: `PROJECT.md` status, and which of its sections are still
+   - Context: `PROJECT.md` status, and which of its sections (Idea, Why,
+     Vision, Goals, Constraints, Stakeholders, Interfaces) are still
      placeholders/deferred.
-   - Design: status of each of the four design docs.
-   - Specification: count of features with/without at least one spec;
-     count of specs by `status`; count of data classes and state machines
-     by `status`.
-   - Implementation: count of specs by `implementation_status`.
-   - Test: count of test reports by `result`.
+   - Design: existence/status of `ARCHITECTURE.md`, `UI.md`,
+     `FEATURES.md`, `QA.md` — note plainly that the phase which fills
+     these in isn't implemented yet, so "draft with empty sections" is
+     expected, not a problem to flag.
    - **Needs attention**: every document currently `status: needs-revision`,
      with its revision note — surface this prominently, it's the thing
      most likely to be forgotten.

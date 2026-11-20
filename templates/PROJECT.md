@@ -15,14 +15,6 @@ updated: <!-- YYYY-MM-DD -->
 
 <!-- The motivation / reasons behind building it. What happens if it doesn't get built? -->
 
-## Stakeholders
-
-| Name / Group | Role | Interest | Influence | Contact |
-|---|---|---|---|---|
-| | | | | |
-
-<!-- Interest and influence are optional — only fill them in if the project owner wants that level of detail. -->
-
 ## Vision
 
 <!-- One sentence: the end-state this system makes true. -->
@@ -43,6 +35,14 @@ updated: <!-- YYYY-MM-DD -->
 
 ### Time
 
+## Stakeholders
+
+| Name / Group | Role | Interest | Influence | Contact |
+|---|---|---|---|---|
+| | | | | |
+
+<!-- Interest and influence are optional — only fill them in if the project owner wants that level of detail. -->
+
 ## Up-/Downstream Systems & Interfaces
 
 <!-- Other systems this system sends data to, receives data from, or otherwise depends on / is depended on by. -->
@@ -51,10 +51,10 @@ updated: <!-- YYYY-MM-DD -->
 |---|---|---|---|
 | | | | |
 
-## Quality Requirements
+## Documentation
 
-<!-- Non-functional requirements already known (performance, security, availability, usability, scalability, maintainability, etc.). Note whether each is fixed or negotiable. -->
-
-| Requirement | Category | Fixed / Negotiable | Notes |
-|---|---|---|---|
-| | | | |
+<!-- Scaffolded by /skillex-init. This project's documentation lives under
+`docs/`, is version-controlled in git, and is browsable as a static site
+with mkdocs (see `mkdocs.yml` at the project root). Every skillex document
+carries a small frontmatter block (id/phase/status/updated) — see
+references/doc-conventions.md for the full schema. -->
