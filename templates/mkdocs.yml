@@ -21,8 +21,8 @@ nav:
   - Home: index.md
   - Context:
       - Project: context/PROJECT.md
+  - Features: design/FEATURES.md
   - Design:
-      - Features: design/FEATURES.md
       - Architecture: design/ARCHITECTURE.md
       - UI/UX: design/UI.md
       - QA: design/QA.md

@@ -16,10 +16,15 @@ scan as `status.md`, then applies this priority order:
 4. **`PROJECT.md`'s Constraints/Stakeholders/Interfaces sections still
    placeholders and not explicitly deferred** → suggest `/skillex-context`.
 
-5. **Everything above is clear** → say so plainly: Context is complete,
-   and the Design/Specification/Implementation/Test/Documentation phases
-   that would come next aren't implemented in skillex yet. Don't suggest
-   a skill that doesn't exist.
+5. **`FEATURES.md` has no `FEAT-*` entries yet** → suggest
+   `/skillex-feature`.
+
+6. **Everything above is clear** → say so plainly: Context and at least
+   one feature are in place, and the Architecture/UI/QA (rest of Design),
+   Specification, Implementation, Test, and Documentation phases that
+   would come next aren't implemented in skillex yet. Mention that
+   `/skillex-feature` can be run again any time to add more features.
+   Don't suggest a skill that doesn't exist.
 
 Only act automatically (run the suggested skill without waiting for
 confirmation) if the user invoked `/skillex-next --auto` or equivalently

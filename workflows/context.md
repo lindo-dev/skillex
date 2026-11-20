@@ -80,7 +80,4 @@ Goals — remains deferred; see `references/doc-conventions.md`), bump
 `updated`, and commit with message `docs(context): define project
 context`.
 
-Design, Specification, Implementation, Test, and Documentation phases are
-not yet implemented in skillex. Tell the user Context is complete and that
-further phases will be added later — don't suggest a skill that doesn't
-exist.
+Suggest `/skillex-feature` as the next step.

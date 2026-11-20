@@ -14,10 +14,10 @@ path/anchor, and flag each one — per `references/doc-conventions.md`'s
 
 <approach>
 1. Grep `docs/` for the literal path (and each changed anchor) you were
-   given. Right now the only possible dependents are `design/
-   ARCHITECTURE.md`, `UI.md`, `FEATURES.md`, and `QA.md` — they're empty
-   placeholders until their own phase is implemented, so finding no
-   matches is expected, not a failure.
+   given. `FEATURES.md` is a real document that may reference
+   `PROJECT.md`'s Goals/Vision anchors. `design/ARCHITECTURE.md`, `UI.md`,
+   and `QA.md` are still empty placeholders until their own phase is
+   implemented, so finding no matches there is expected, not a failure.
 2. For each match, open the file:
    - Set `status: needs-revision` in its frontmatter.
    - Append (don't replace existing content) a `## Revision notes`

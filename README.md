@@ -34,11 +34,13 @@ write those documents well and keep them consistent, not to hide them.
 | Project init | `/skillex-init` | `docs/` tree, `config.yaml`, `mkdocs.yml` |
 | Idea | `/skillex-idea` | Idea, Why, Vision, Goals in `docs/context/PROJECT.md` |
 | Context | `/skillex-context` | Constraints, Stakeholders, Interfaces in `docs/context/PROJECT.md` |
+| Feature | `/skillex-feature` | One or more `FEAT-*` entries in `docs/design/FEATURES.md` — repeatable, not a one-time gate |
 
-Design, Specification, Implementation, Test, and Documentation come next
-but aren't implemented yet — `/skillex-init` scaffolds placeholder files
-for them (`docs/design/{FEATURES,ARCHITECTURE,UI,QA}.md`) so the project
-structure and mkdocs nav are already in place when those phases arrive.
+Architecture, UI/UX, QA (the rest of Design), Specification,
+Implementation, Test, and Documentation come next but aren't implemented
+yet — `/skillex-init` scaffolds placeholder files for them
+(`docs/design/{ARCHITECTURE,UI,QA}.md`) so the project structure and
+mkdocs nav are already in place when those phases arrive.
 
 Supporting skills:
 

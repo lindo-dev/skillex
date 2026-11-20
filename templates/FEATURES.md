@@ -1,13 +1,20 @@
 ---
 id: FEATURES
-phase: design
+phase: feature
 status: draft
 updated: <!-- YYYY-MM-DD -->
 ---
 
 # Features
 
-<!-- Scaffolded by /skillex-init. The phase that fills this in (coarse
-grained feature definitions) is not yet implemented in skillex — this
-file is a placeholder so the project structure and mkdocs nav are already
-in place. -->
+<!--
+Headline level only — a name and a one-paragraph summary. Keep features
+at a consistent granularity (e.g. user management, reporting, contract
+creation, recipe management) — detailed behavior/acceptance criteria
+belong to later phases, not here. Filled in by /skillex-feature, which
+can be run repeatedly to add more.
+-->
+
+## FEAT-1: <name>
+
+- **Summary:** <!-- one paragraph: what this feature covers and why it's needed -->

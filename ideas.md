@@ -14,6 +14,7 @@ Goals of skillex
 * check lower level input against upper level input (e. g. features against goals)
 * the user should confirm the output after each step and can edit it if he is not satisfied with the result
 * Ask for examples to clarify things
+* Anything should have a 
 
 # Artifacts
 ## config.yaml
@@ -97,12 +98,27 @@ The user should provide a list of know systems the system will interact with or 
 * Stakeholder list in PROJECT.md
 * Interfaces list in PROJECT.md
 
+## Feature
+### Input
+* config.yaml
+* PROJECT.md
+* ARCHITECTURE.md
+* UI.md
+* FEATURES.md
+* QA.md
+
+## Workflow
+
+Ask the user for a feature he wants to have in the system. It should be a coarse grained feature with a name and a summary. The user can add more features after one is done. Challenge the features against the goals from PROJECT.md. The goal of this step is to have a coarse grained idea of features in this system for the further steps.
+
+## Output
+* Feature list in FEATURES.md
+
 ## Design (ignore)
-* Features
-* Architecture
-* UI/UX
-* Documentation
-* Test/Quality/Verification
+Architecture
+UI/UX
+Documentation
+Test/Quality/Verification
 ## Specification (ignore)
 ## Implementation (ignore)
 ## Test/Verification (ignore)

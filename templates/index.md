@@ -9,10 +9,12 @@ history. Start with [Project Context](context/PROJECT.md).
 | Phase | Status |
 |---|---|
 | Context | <!-- status --> |
+| Feature | <!-- n features --> |
 | Design | <!-- status --> |
 
-<!-- Design, Specification, Implementation, Test, and Documentation phases
-aren't implemented in skillex yet; their placeholder files exist under
-docs/design/ but have no content. -->
+<!-- Architecture/UI/QA (the rest of Design), Specification,
+Implementation, Test, and Documentation phases aren't implemented in
+skillex yet; their placeholder files exist under docs/design/ but have
+no content. -->
 
 <!-- Kept current by /skillex-status; regenerate rather than hand-edit the table. -->

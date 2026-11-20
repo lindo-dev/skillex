@@ -12,7 +12,7 @@ Every document skillex manages opens with a YAML frontmatter block:
 ```yaml
 ---
 id: PROJECT            # stable identifier, matching the file name
-phase: context          # context | design (further phase values are added as later phases are implemented)
+phase: context          # context | feature | design (further phase values are added as later phases are implemented)
 status: draft           # draft | in-review | approved | needs-revision
 updated: 2026-11-20     # ISO date, bump on every substantive edit
 ---
@@ -31,10 +31,19 @@ standards/best practices adopted during an interview (see
 A document's anchors are just its markdown headings, lowercased and
 hyphenated the way most renderers (and mkdocs) do it automatically — e.g.
 `## Vision` in `PROJECT.md` is `context/PROJECT.md#vision`. No separate ID
-scheme is needed for `PROJECT.md`. Further ID/anchor conventions (for
-features, architecture decisions, specs, etc.) will be defined once the
-phases that produce them are implemented — don't invent them ahead of
-that.
+scheme is needed for `PROJECT.md`.
+
+Features use a numbered ID instead, since they're individual entries
+within one document rather than fixed sections: `FEAT-1`, `FEAT-2`, ... as
+`## FEAT-1: <name>` headings in `FEATURES.md` (anchor `#feat-1`). IDs are
+never reused or renumbered, even if a feature is dropped — mark it
+`status: dropped` in its own entry instead (as a line under the feature,
+e.g. `- **Status:** dropped — <reason>`), so references elsewhere never go
+stale silently.
+
+Further ID/anchor conventions (for architecture decisions, specs, etc.)
+will be defined once the phases that produce them are implemented — don't
+invent them ahead of that.
 
 ## Propagating a revision
 
@@ -45,10 +54,10 @@ When `/skillex-revise` changes a document:
 3. For each match, set that file's `status: needs-revision` and append a one-line note under a `## Revision notes` section naming what changed upstream and why it might matter — don't try to guess the fix.
 4. Never silently edit a downstream document on someone else's behalf; `needs-revision` is a flag for a human (or a later skillex skill run) to act on.
 
-Right now `ARCHITECTURE.md`, `UI.md`, `FEATURES.md`, and `QA.md` are the
-only possible dependents, and they're empty placeholders until their own
-phase is implemented — so finding nothing to flag is expected, not a bug
-in the search.
+`FEATURES.md` is a real dependent of `PROJECT.md` (each feature is checked
+against its Goals/Vision). `ARCHITECTURE.md`, `UI.md`, and `QA.md` remain
+empty placeholders until their own phase is implemented — finding nothing
+to flag there is expected, not a bug in the search.
 
 ## Human readability over tooling
 

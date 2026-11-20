@@ -34,9 +34,6 @@ still placeholders, suggest `/skillex-idea` first — context decisions
 check them against, though the user can insist on proceeding anyway.
 
 Otherwise follow the context workflow end to end, one sub-step at a time,
-confirming content with the user before writing it. Commit when done.
-
-Design, Specification, Implementation, Test, and Documentation phases are
-not yet implemented in skillex — say so plainly once Context is complete,
-rather than suggesting a skill that doesn't exist.
+confirming content with the user before writing it. Commit when done, and
+suggest `/skillex-feature` as the next step.
 </process>

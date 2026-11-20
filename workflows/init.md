@@ -25,9 +25,10 @@ project that will be developed with skillex.
 4. **Copy templates**, filling in what's already known (today's date for
    `updated`, the project name where templates reference it) and leaving
    everything else as the template's placeholders — `/skillex-idea` and
-   `/skillex-context` fill in `PROJECT.md`'s actual content. The other
-   design documents stay as placeholders; the phase that fills them in
-   isn't implemented yet:
+   `/skillex-context` fill in `PROJECT.md`'s actual content, and
+   `/skillex-feature` fills in `FEATURES.md`'s. `ARCHITECTURE.md`, `UI.md`,
+   and `QA.md` stay as placeholders; the phase that fills them in isn't
+   implemented yet:
    - `templates/PROJECT.md` → `docs/context/PROJECT.md`
    - `templates/FEATURES.md` → `docs/design/FEATURES.md`
    - `templates/ARCHITECTURE.md` → `docs/design/ARCHITECTURE.md`
