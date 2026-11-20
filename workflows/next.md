@@ -23,11 +23,18 @@ scan as `status.md`, then applies this priority order:
    `QA.md`'s Test/Verification Concept sections are missing or still
    placeholders and not explicitly deferred** → suggest `/skillex-design`.
 
-7. **Everything above is clear** → say so plainly: Context, Feature, and
-   Design are in place, and the Specification/Implementation/Test phases
-   that would come next aren't implemented in skillex yet. Mention that
-   `/skillex-feature` can be run again any time to add more features.
-   Don't suggest a skill that doesn't exist.
+7. **No file exists under `docs/specs/` yet** → suggest `/skillex-specify`,
+   naming a `FEAT-<n>` with no linked use case as a starting point. This
+   isn't a completeness gate — Specification is explicitly partial, so
+   don't hold this priority for every feature to have one, just get the
+   first artifact started.
+
+8. **Everything above is clear** → say so plainly: Context, Feature,
+   Design, and at least one specification artifact are in place, and the
+   Implementation/Test phases that would come next aren't implemented in
+   skillex yet. Mention that `/skillex-feature` and `/skillex-specify` can
+   both be run again any time to add more. Don't suggest a skill that
+   doesn't exist.
 
 Only act automatically (run the suggested skill without waiting for
 confirmation) if the user invoked `/skillex-next --auto` or equivalently

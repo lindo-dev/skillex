@@ -26,3 +26,8 @@ nav:
       - Architecture: design/ARCHITECTURE.md
       - UI/UX: design/UI.md
       - QA: design/QA.md
+  - Specs:
+      - Use Cases: []
+      - Functions: []
+      - Entities: []
+      - Statemachines: []

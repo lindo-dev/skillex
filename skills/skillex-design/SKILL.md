@@ -36,9 +36,6 @@ easier to challenge once there's at least a rough feature set, though the
 user can insist on proceeding anyway.
 
 Otherwise follow the design workflow end to end, one sub-step at a time,
-confirming content with the user before writing it. Commit when done.
-
-Specification, Implementation, and Test phases are not yet implemented in
-skillex — say so plainly once Design is complete, rather than suggesting
-a skill that doesn't exist.
+confirming content with the user before writing it. Commit when done,
+and suggest `/skillex-specify` as the next step.
 </process>

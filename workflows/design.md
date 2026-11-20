@@ -78,9 +78,11 @@ performance benchmarking) — the goal is a concept with no gaps, not just
 a test matrix.
 
 Write into `QA.md`'s **Test Concept** (the level/scope/writer/runner
-table) and **Verification Concept** (the rest). Leave **Feature
-Requirements** as-is — that's filled in by Specification, not yet
-implemented.
+table) and **Verification Concept** (the general approach). Then turn the
+verification concept into a concrete, assigned-to-someone list in
+**Items under QA** (one `QA-<n>` row per item — see
+`references/doc-conventions.md` for the ID scheme). Leave **Feature
+Requirements** as-is — no implemented phase fills it in yet.
 
 ## Wrap-up
 
@@ -90,6 +92,4 @@ parts remain deferred), bump each `updated`, and commit with message
 `docs(design): define architecture, UI/UX, documentation needs, and QA
 concept`.
 
-Specification, Implementation, and Test phases are not yet implemented in
-skillex. Tell the user Design is complete and that further phases will be
-added later — don't suggest a skill that doesn't exist.
+Suggest `/skillex-specify` as the next step.

@@ -14,11 +14,11 @@ path/anchor, and flag each one — per `references/doc-conventions.md`'s
 
 <approach>
 1. Grep `docs/` for the literal path (and each changed anchor) you were
-   given. `FEATURES.md`, `ARCHITECTURE.md`, `UI.md`, and `QA.md` are all
-   real documents now and may reference `PROJECT.md`'s anchors or a
-   `FEAT-<n>`. `QA.md`'s Feature Requirements section is still an empty
-   placeholder until Specification is implemented, so no matches there is
-   expected, not a failure.
+   given. `FEATURES.md`, `ARCHITECTURE.md`, `UI.md`, `QA.md`, and every
+   file under `docs/specs/` are all real documents that may reference
+   `PROJECT.md`'s anchors, a `FEAT-<n>`, or (for specs) an `E-<n>`/
+   `ST-<n>`. `QA.md`'s Feature Requirements section is still an empty
+   placeholder, so no matches there is expected, not a failure.
 2. For each match, open the file:
    - Set `status: needs-revision` in its frontmatter.
    - Append (don't replace existing content) a `## Revision notes`

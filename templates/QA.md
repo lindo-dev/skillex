@@ -17,10 +17,18 @@ updated: <!-- YYYY-MM-DD -->
 
 ## Verification Concept
 
-<!-- Beyond tests: what else needs quality-checking or verification (e.g. accessibility audit, security review, documentation review, performance benchmarking), and by whom. The goal is no gaps, not just a test matrix. -->
+<!-- The general approach to catching what tests don't: how and when something beyond testing gets checked. The goal is no gaps, not just a test matrix. -->
+
+## Items under QA
+
+<!-- The concrete list the Verification Concept above produces: specific things that need quality-checking or verification beyond the test matrix (e.g. an accessibility audit, a security review, a documentation review, performance benchmarking), and who's responsible for each. IDs are never reused or renumbered — mark a dropped item's Owner as "dropped" instead. -->
+
+| ID | Item | Verification Method | Owner |
+|---|---|---|---|
+| | | | |
 
 ## Feature Requirements
 
-<!-- Fine-grained, per-feature requirements/acceptance criteria. Filled in
-by the Specification phase, not yet implemented in skillex — this
-section stays a placeholder until then. -->
+<!-- Fine-grained, per-feature requirements/acceptance criteria. Not
+produced by any phase implemented in skillex yet — this section stays a
+placeholder. -->

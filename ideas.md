@@ -157,9 +157,29 @@ The goal of this step is to have a solid test concept that is used in the furthe
 * Architectural concept and Architectural/Technical decision list in ARCHITECTURE.md
 * UI/UX concept and UI/UX decision list in UI.md
 * Documentation decision list in PROJECT.md
-* Test, Quality Assurance and Verification concept in QA.md
+* Test, Quality Assurance and Verification concept and Items under QA list in QA.md
 
-## Specification (ignore)
+## Specification
+### Input
+* config.yaml
+* PROJECT.md
+* ARCHITECTURE.md
+* UI.md
+* FEATURES.md
+* QA.md
+
+## Workflow
+
+Ask the user what he wants to specify. The user can describe the system in use cases, entities, statemachines and functions (artifacts). The use cases use the entities and changes the state of the entities. Functions are used to encapsulate functionality and can be used to describe logic that is not part of a use case (e. g. batch function, event listener). Verify the created artifacts against the already available information. The data used in a use case or function must be included in an entity. Any state and state change in a use case or function must be included in a statemachine. An entity can reference a statemachine. 
+
+The goal of this step is to refine features into use cases, entities, statemachines and functions. This is the foundation for human verification and also for the coding agent to know what he should implement. The goal is not to specify the whole feature. It is also possible to start with a subset or only one use case.
+
+## Output
+* Use-Cases in UC-[X].md
+* Functions in F-[x].md
+* Entity in E-[x].md
+* Statemachine in ST-[x].md
+
 ## Implementation (ignore)
 ## Test/Verification (ignore)
 
@@ -172,3 +192,4 @@ The goal of this step is to have a solid test concept that is used in the furthe
 
 # Notes (ignore)
 * constraints are non negotiable. The AI asks for what do you want --> arch decisions
+* no further question related to additionally checked items (QA)

@@ -7,7 +7,8 @@ by reading the documents' frontmatter — never from a separate state file.
 
 1. **Scan `docs/`** and read every managed document's frontmatter
    (`context/PROJECT.md`, `design/FEATURES.md`, `design/ARCHITECTURE.md`,
-   `design/UI.md`, `design/QA.md`), plus `config.yaml` if present.
+   `design/UI.md`, `design/QA.md`, every `specs/*.md`), plus `config.yaml`
+   if present.
 
 2. **Build a summary**:
    - Context: `PROJECT.md` status, and which of its sections (Idea, Why,
@@ -16,10 +17,14 @@ by reading the documents' frontmatter — never from a separate state file.
    - Feature: `FEATURES.md` status and count of `FEAT-*` entries.
    - Design: status of `ARCHITECTURE.md` (count of `AD-*`/modules), `UI.md`,
      `PROJECT.md`'s Documentation table, and `QA.md`'s Test/Verification
-     Concept sections. `QA.md`'s Feature Requirements section stays a
-     placeholder — note plainly that Specification (which fills it in)
-     isn't implemented yet, so empty there is expected, not a problem to
-     flag.
+     Concept and Items under QA sections.
+   - Specification: count of `UC-*`/`F-*`/`E-*`/`ST-*` files by `status`,
+     and which `FEAT-*` entries have no linked use case/function yet —
+     report this as information, not a gap to close (Specification is
+     explicitly partial).
+   - `QA.md`'s Feature Requirements section stays a placeholder — note
+     plainly that no implemented phase fills it in yet, so empty there is
+     expected, not a problem to flag.
    - **Needs attention**: every document currently `status: needs-revision`,
      with its revision note — surface this prominently, it's the thing
      most likely to be forgotten.

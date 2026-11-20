@@ -12,7 +12,7 @@ Every document skillex manages opens with a YAML frontmatter block:
 ```yaml
 ---
 id: PROJECT            # stable identifier, matching the file name
-phase: context          # context | feature | design (further phase values are added as later phases are implemented)
+phase: context          # context | feature | design | specification (further phase values are added as later phases are implemented)
 status: draft           # draft | in-review | approved | needs-revision
 updated: 2026-11-20     # ISO date, bump on every substantive edit
 ---
@@ -48,22 +48,33 @@ of relying on headings, since there can be any number of them:
   `ARCHITECTURE.md` (anchor `#module-<slug>`) — the slug, not a number,
   is the stable identifier; pick it once and don't rename it just to tidy
   up.
+- Items under QA: `QA-1`, `QA-2`, ... as table rows in `QA.md`'s Items
+  under QA table.
 
-Features, Goals, and Constraints also carry a **Source** (Features: a
-bullet under the entry; Goals/Constraints: a table column) — see
-`references/overarching-behaviour.md`'s "Give everything a unique ID and
-a source". Architectural decisions don't: their `Context`/`Decision`
-fields already capture the rationale.
+Specification artifacts go one step further and each get their own file
+under `docs/specs/`, named after their ID with no slug:
+
+- Use cases: `docs/specs/UC-1.md`, `UC-2.md`, ...
+- Functions: `docs/specs/F-1.md`, `F-2.md`, ...
+- Entities: `docs/specs/E-1.md`, `E-2.md`, ...
+- Statemachines: `docs/specs/ST-1.md`, `ST-2.md`, ...
+
+Features, Goals, Constraints, and every specification artifact also carry
+a **Source** — see `references/overarching-behaviour.md`'s "Give
+everything a unique ID and a source". Architectural decisions and Items
+under QA don't: an AD's `Context`/`Decision` fields already capture the
+rationale, and a QA item's Owner already covers who's responsible for it.
 
 IDs are never reused or renumbered, even if the item is dropped — mark it
-dropped in its own entry/row instead (a `- **Status:** dropped — <reason>`
-line for a feature or decision, or `dropped` in the Category cell for a
-goal/constraint, with the reason in the Goal/Constraint cell), so
-references elsewhere never go stale silently.
+dropped in its own entry/row/file instead (a `- **Status:** dropped —
+<reason>` line for a feature, decision, or specification artifact, or
+`dropped` in the Category/Owner cell for a goal/constraint/QA item, with
+the reason alongside it), so references elsewhere never go stale
+silently.
 
-Further ID/anchor conventions (for specs, test cases, etc.) will be
-defined once the phases that produce them are implemented — don't invent
-them ahead of that.
+Further ID/anchor conventions (for test cases, etc.) will be defined once
+the phases that produce them are implemented — don't invent them ahead of
+that.
 
 ## Propagating a revision
 
@@ -76,10 +87,12 @@ When `/skillex-revise` changes a document:
 
 `FEATURES.md` is a dependent of `PROJECT.md` (each feature is checked
 against its Goals/Vision). `ARCHITECTURE.md`, `UI.md`, and `QA.md` are
-dependents of both `PROJECT.md` and `FEATURES.md`. `QA.md`'s Feature
-Requirements section stays an empty placeholder until Specification is
-implemented — finding nothing to flag there is expected, not a bug in the
-search.
+dependents of both `PROJECT.md` and `FEATURES.md`. Every file under
+`docs/specs/` is a dependent of `FEATURES.md` (via its `Feature:` field)
+and, for use cases/functions, of whichever `E-<n>`/`ST-<n>` files it
+references. `QA.md`'s Feature Requirements section stays an empty
+placeholder — no implemented phase fills it in yet, so finding nothing to
+flag there is expected, not a bug in the search.
 
 ## Human readability over tooling
 

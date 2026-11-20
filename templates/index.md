@@ -11,9 +11,10 @@ history. Start with [Project Context](context/PROJECT.md).
 | Context | <!-- status --> |
 | Feature | <!-- n features --> |
 | Design | <!-- status --> |
+| Specification | <!-- n specs --> |
 
-<!-- Specification, Implementation, and Test phases aren't implemented in
-skillex yet; QA.md's Feature Requirements section (which Specification
-fills in) stays a placeholder until then. -->
+<!-- Implementation and Test phases aren't implemented in skillex yet;
+QA.md's Feature Requirements section stays a placeholder until a phase
+fills it in. -->
 
 <!-- Kept current by /skillex-status; regenerate rather than hand-edit the table. -->
