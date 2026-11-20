@@ -62,8 +62,9 @@ wants help. Ask the format for each (markdown, PDF, in-app help, etc.).
 
 Write into `PROJECT.md`'s **Documentation** section, below the scaffolded
 note about skillex's own docs, as a table of what's needed and in what
-format. This list is what the (not yet implemented) Implementation phase
-will need to produce and the Test/Quality phase will need to check.
+format. This list is what `/skillex-implement` draws on when deciding
+whether a built artifact's scope touches a documentation deliverable, and
+what the Test/Quality phase (not yet implemented) will need to check.
 
 ## 4. Test / Quality / Verification
 

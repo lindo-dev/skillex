@@ -180,7 +180,27 @@ The goal of this step is to refine features into use cases, entities, statemachi
 * Entity in E-[x].md
 * Statemachine in ST-[x].md
 
-## Implementation (ignore)
+## Implementation
+### Input
+* config.yaml
+* PROJECT.md
+* ARCHITECTURE.md
+* UI.md
+* FEATURES.md
+* QA.md
+* docs/specs/UC-*.md, F-*.md, E-*.md, ST-*.md
+
+## Workflow
+
+Ask the user which use case(s) and/or function(s) he wants built in this iteration — new ones that are approved but not started, or already-implemented ones whose spec changed since (flagged needs-revision). Load the architecture, UI/UX, constraints and interfaces, and QA test concept already on record so the code fits what was already decided instead of re-deciding it. Draft a short implementation plan per artifact (files, how it maps to the chosen architecture's building blocks) and get the user's go-ahead before writing code. Then implement: write the code, write the automated tests the QA test concept calls for, and verify the project still builds and its tests pass before calling it done. If the spec turns out to be ambiguous or wrong while implementing it, stop and fix the spec with the user rather than guessing.
+
+The goal of this step is to turn an approved subset of the specification into working, tested code, keeping each use case/function's implementation status honest (not started / in progress / implemented) so the next iteration knows what's left. It is not required to implement everything at once — same iterative, partial spirit as Specification.
+
+## Output
+* Code and automated tests implementing the selected UC-[x]/F-[x]
+* `implementation_status` and an Implementation section (files/tests/notes) on each UC-[x]/F-[x] touched
+* Any PROJECT.md Documentation item whose scope was touched, if the user wants it drafted now
+
 ## Test/Verification (ignore)
 
 # Templates

@@ -21,6 +21,15 @@ updated: 2026-11-20     # ISO date, bump on every substantive edit
 Do not invent new status vocab. If a value doesn't fit, it's a sign the
 document is in the wrong phase, not a reason to add a new status.
 
+`UC-<n>.md` and `F-<n>.md` carry one additional frontmatter field:
+
+```yaml
+implementation_status: not-started   # not-started | in-progress | implemented
+```
+
+See "Implementation status on specification artifacts" below for what
+this tracks and how it differs from `status`.
+
 `config.yaml` isn't a markdown document and carries no frontmatter — see
 `templates/config.yaml` for its shape. It tracks the project name and any
 standards/best practices adopted during an interview (see
@@ -76,6 +85,24 @@ Further ID/anchor conventions (for test cases, etc.) will be defined once
 the phases that produce them are implemented — don't invent them ahead of
 that.
 
+## Implementation status on specification artifacts
+
+`UC-<n>.md` and `F-<n>.md` each carry a frontmatter `implementation_status`
+(`not-started` | `in-progress` | `implemented`), set by `/skillex-implement`,
+and an **Implementation** body section (Files/Tests/Notes) it fills in
+alongside that field. `implementation_status` is deliberately separate
+from the file's frontmatter `status`: `status` tracks whether the
+*specification* is settled (draft/in-review/approved/needs-revision);
+`implementation_status` tracks whether *code* exists for it. A use case
+can be `status: approved` and `implementation_status: not-started` at the
+same time — that's the normal, expected state for anything not yet
+picked for an iteration, not a contradiction. Don't fold one into the
+other or invent a combined status value.
+
+Entities (`E-<n>`) and statemachines (`ST-<n>`) don't get their own
+`implementation_status` — they're realized as part of whichever
+`UC-<n>`/`F-<n>` implements them, so tracking it there is enough.
+
 ## Propagating a revision
 
 When `/skillex-revise` changes a document:
@@ -84,6 +111,7 @@ When `/skillex-revise` changes a document:
 2. Search `docs/` for every file that references the revised document's path or any of its anchors.
 3. For each match, set that file's `status: needs-revision` and append a one-line note under a `## Revision notes` section naming what changed upstream and why it might matter — don't try to guess the fix.
 4. Never silently edit a downstream document on someone else's behalf; `needs-revision` is a flag for a human (or a later skillex skill run) to act on.
+5. If the flagged file is a `UC-<n>`/`F-<n>` with `implementation_status: implemented`, say so explicitly in the revision note (e.g. "already implemented in `src/...` — code may need to change too") and downgrade `implementation_status` to `in-progress` — this is bookkeeping about implementation state, not an edit to the spec's content, so it doesn't conflict with point 4. Leave `not-started`/`in-progress` as they are; there's nothing finished to flag as newly stale.
 
 `FEATURES.md` is a dependent of `PROJECT.md` (each feature is checked
 against its Goals/Vision). `ARCHITECTURE.md`, `UI.md`, and `QA.md` are

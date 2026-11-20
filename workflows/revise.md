@@ -39,7 +39,11 @@ workflow follows.
    append a `## Revision notes` section with one line naming what changed
    upstream and why it might matter. Do not edit the dependent document's
    actual content — that's a decision for whoever revisits it (possibly
-   the same user, right now, if they want to continue the chain; ask).
+   the same user, right now, if they want to continue the chain; ask). If
+   the flagged file is a `UC-<n>`/`F-<n>` with `implementation_status:
+   implemented`, the agent downgrades it to `in-progress` and says so in
+   the note — that's a signal existing code may need to change too, not
+   just the spec text.
 
 7. **Commit** with message `docs: revise <document> and flag dependents`.
 

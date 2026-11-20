@@ -76,7 +76,8 @@ per file once the user confirms it, or leave `draft` if they expect to
 revise it further. Commit with message `docs(specify): add specification
 artifact(s)`.
 
-Implementation and Test phases are not yet implemented in skillex. Tell
-the user they can run `/skillex-specify` again any time to specify more,
-and that further phases will be added later — don't suggest a skill that
-doesn't exist.
+Suggest `/skillex-implement` once at least one `UC-<n>`/`F-<n>` is
+`status: approved` — that's enough to start an implementation iteration.
+Also tell the user they can run `/skillex-specify` again any time to
+specify more. Test phase is not yet implemented in skillex — don't
+suggest a skill that doesn't exist.

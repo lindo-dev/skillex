@@ -25,9 +25,15 @@ path/anchor, and flag each one — per `references/doc-conventions.md`'s
      section — or a new bullet under it if one already exists — with one
      line: what changed upstream, and why it might matter to this
      document specifically (not a generic "something changed").
-3. Never edit the body content of a flagged document beyond that note —
-   you flag, a human (or a later skill run) decides what to actually
-   change.
+   - If the file is a `UC-<n>`/`F-<n>` with `implementation_status:
+     implemented`, say so in the note (e.g. "already implemented in
+     `src/...` — code may need to change too") and downgrade
+     `implementation_status` to `in-progress` — that's bookkeeping, not a
+     content edit, so it doesn't violate point 3. Leave `not-started`/
+     `in-progress` alone; there's nothing finished to flag as newly stale.
+3. Never edit the body content of a flagged document beyond the note and
+   the `implementation_status` downgrade above — you flag, a human (or a
+   later skill run) decides what to actually change.
 4. Report back the list of files you flagged, and any file that looked
    like it should be checked but didn't match cleanly (so the caller can
    judge it was a false negative worth a second look).

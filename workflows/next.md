@@ -29,12 +29,19 @@ scan as `status.md`, then applies this priority order:
    don't hold this priority for every feature to have one, just get the
    first artifact started.
 
-8. **Everything above is clear** → say so plainly: Context, Feature,
-   Design, and at least one specification artifact are in place, and the
-   Implementation/Test phases that would come next aren't implemented in
-   skillex yet. Mention that `/skillex-feature` and `/skillex-specify` can
-   both be run again any time to add more. Don't suggest a skill that
-   doesn't exist.
+8. **Any `UC-<n>`/`F-<n>` is eligible for `/skillex-implement`** — either
+   `status: approved` with `implementation_status: not-started`, or
+   flagged for adaptation (see `workflows/implement.md`'s step 1 and
+   `references/doc-conventions.md`) — → suggest `/skillex-implement`,
+   naming the eligible artifact(s). This isn't a completeness gate
+   either — a single eligible artifact is enough to start an iteration.
+
+9. **Everything above is clear** → say so plainly: Context, Feature,
+   Design, Specification, and Implementation are all in motion, and the
+   Test phase that would come next isn't implemented in skillex yet.
+   Mention that `/skillex-feature`, `/skillex-specify`, and
+   `/skillex-implement` can all be run again any time to add more. Don't
+   suggest a skill that doesn't exist.
 
 Only act automatically (run the suggested skill without waiting for
 confirmation) if the user invoked `/skillex-next --auto` or equivalently

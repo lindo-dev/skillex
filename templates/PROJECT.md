@@ -63,7 +63,7 @@ with mkdocs (see `mkdocs.yml` at the project root). Every skillex document
 carries a small frontmatter block (id/phase/status/updated) — see
 references/doc-conventions.md for the full schema. -->
 
-<!-- Filled in by /skillex-design: which documentation this project needs to produce (user manual, admin manual, API reference, ...) and in what format. What Implementation (not yet implemented) must produce and Test/QA must check. -->
+<!-- Filled in by /skillex-design: which documentation this project needs to produce (user manual, admin manual, API reference, ...) and in what format. What /skillex-implement must produce and Test/QA (not yet implemented) must check. -->
 
 | Document | Audience / Purpose | Format |
 |---|---|---|

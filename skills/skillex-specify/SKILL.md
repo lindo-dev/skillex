@@ -42,7 +42,9 @@ specified, gather it, cross-check it against entities/statemachines/
 features/project context, confirm and write it, then loop until the user
 says they're done. Commit when done.
 
-Implementation and Test phases are not yet implemented in skillex — say
-so plainly once the user is done for now, rather than suggesting a skill
-that doesn't exist.
+Suggest `/skillex-implement` once at least one artifact is
+`status: approved` — implementation can start on a subset, specification
+doesn't need to be complete first. Test phase is not yet implemented in
+skillex — say so plainly rather than suggesting a skill that doesn't
+exist.
 </process>

@@ -22,6 +22,12 @@ by reading the documents' frontmatter — never from a separate state file.
      and which `FEAT-*` entries have no linked use case/function yet —
      report this as information, not a gap to close (Specification is
      explicitly partial).
+   - Implementation: count of `UC-*`/`F-*` files by `implementation_status`
+     (not-started/in-progress/implemented — see
+     `references/doc-conventions.md`), and which are flagged
+     `needs-revision` while already `implemented`/`in-progress` (code may
+     be stale). Report as information, not a gap — Implementation is
+     explicitly partial too.
    - `QA.md`'s Feature Requirements section stays a placeholder — note
      plainly that no implemented phase fills it in yet, so empty there is
      expected, not a problem to flag.
