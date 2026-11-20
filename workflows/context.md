@@ -28,10 +28,14 @@ committed to) — ask whether it's a hard constraint or a preference, and
 record it accordingly (preferences can go in Goals instead, or be noted as
 soft in the constraint itself). Cross-check against the **Goals** section
 already written — a constraint that quietly rules out a stated goal is
-worth flagging before it's recorded.
+worth flagging before it's recorded. Ask its source — the user, a
+specific stakeholder, a legal/organisational requirement — rather than
+assuming it's the user's own; see `references/overarching-behaviour.md`.
 
-Write into **Constraints**, split by category; leave a category's heading
-with no content (not a placeholder sentence) if genuinely nothing applies.
+Write each as a row in **Constraints**' table with the next available
+`CONSTRAINT-<n>` ID (see `references/doc-conventions.md`) and its
+category; skip the row entirely (don't add a placeholder row) for a
+category where genuinely nothing applies.
 
 ## 2. Stakeholders
 

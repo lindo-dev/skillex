@@ -21,19 +21,23 @@ updated: <!-- YYYY-MM-DD -->
 
 ## Goals
 
-<!-- The main goals, grouped by category if that helps (e.g. business, user, technical). Each goal should be checkable — state what "achieved" looks like. -->
+<!-- Each goal should be checkable — state what "achieved" looks like, as part of the Goal text. Source: who/what this goal came from (the user, a specific stakeholder, a referenced standard). IDs are never reused or renumbered — mark a dropped goal's Category as "dropped" instead. -->
+
+| ID | Goal | Category | Source |
+|---|---|---|---|
+| | | | |
+
+<!-- Category: business/organisational, user/customer, or technical. -->
 
 ## Constraints
 
-### Technical
+<!-- Source: who/what this constraint came from. IDs are never reused or renumbered — mark a dropped constraint's Category as "dropped" instead. -->
 
-### Organisational
+| ID | Constraint | Category | Source |
+|---|---|---|---|
+| | | | |
 
-### Legal / Compliance
-
-### Budget
-
-### Time
+<!-- Category: Technical, Organisational, Legal / Compliance, Budget, or Time. -->
 
 ## Stakeholders
 

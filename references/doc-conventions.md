@@ -33,13 +33,26 @@ hyphenated the way most renderers (and mkdocs) do it automatically — e.g.
 `## Vision` in `PROJECT.md` is `context/PROJECT.md#vision`. No separate ID
 scheme is needed for `PROJECT.md`.
 
-Features use a numbered ID instead, since they're individual entries
-within one document rather than fixed sections: `FEAT-1`, `FEAT-2`, ... as
-`## FEAT-1: <name>` headings in `FEATURES.md` (anchor `#feat-1`). IDs are
-never reused or renumbered, even if a feature is dropped — mark it
-`status: dropped` in its own entry instead (as a line under the feature,
-e.g. `- **Status:** dropped — <reason>`), so references elsewhere never go
-stale silently.
+Individually-trackable items within a document get a numbered ID instead
+of relying on headings, since there can be any number of them:
+
+- Features: `FEAT-1`, `FEAT-2`, ... as `## FEAT-1: <name>` headings in
+  `FEATURES.md` (anchor `#feat-1`).
+- Goals: `GOAL-1`, `GOAL-2`, ... as table rows in `PROJECT.md`'s Goals
+  table.
+- Constraints: `CONSTRAINT-1`, `CONSTRAINT-2`, ... as table rows in
+  `PROJECT.md`'s Constraints table.
+
+Each of these also carries a **Source** (Features: a bullet under the
+entry; Goals/Constraints: a table column) — see
+`references/overarching-behaviour.md`'s "Give everything a unique ID and
+a source".
+
+IDs are never reused or renumbered, even if the item is dropped — mark it
+dropped in its own entry/row instead (a `- **Status:** dropped — <reason>`
+line for a feature, or `dropped` in the Category cell for a goal/
+constraint, with the reason in the Goal/Constraint cell), so references
+elsewhere never go stale silently.
 
 Further ID/anchor conventions (for architecture decisions, specs, etc.)
 will be defined once the phases that produce them are implemented — don't

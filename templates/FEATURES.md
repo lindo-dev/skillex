@@ -18,3 +18,4 @@ can be run repeatedly to add more.
 ## FEAT-1: <name>
 
 - **Summary:** <!-- one paragraph: what this feature covers and why it's needed -->
+- **Source:** <!-- who/what this feature came from (the user, a specific stakeholder, derived from a goal) -->

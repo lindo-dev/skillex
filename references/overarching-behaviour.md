@@ -49,6 +49,22 @@ concrete example rather than rephrasing the question — "can you give an
 example of what that would look like in practice?" surfaces
 misunderstandings faster than asking the same question a different way.
 
+## Give everything a unique ID and a source
+
+Any individually-trackable item — a goal, a feature, a constraint, and
+whatever later phases add to that list — gets a stable ID (see the ID
+schemes in `references/doc-conventions.md`) and a recorded **source**:
+where it came from (the user themselves, a specific stakeholder, a
+referenced standard/document, or derived from another already-recorded
+item, e.g. "from Vision"). Ask for the source as part of confirming the
+item, don't default it silently to "the user" — a goal a stakeholder
+insisted on and a goal the user came up with themselves carry different
+weight later.
+
+IDs are never reused or renumbered, even if the item is later dropped —
+record that as a status/note on the item itself instead, so anything that
+refers to the ID elsewhere never goes stale silently.
+
 ## Confirm, and let the user edit
 
 Every step ends with the user confirming what's about to be written (see

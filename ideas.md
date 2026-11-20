@@ -14,7 +14,7 @@ Goals of skillex
 * check lower level input against upper level input (e. g. features against goals)
 * the user should confirm the output after each step and can edit it if he is not satisfied with the result
 * Ask for examples to clarify things
-* Anything should have a 
+* Anything should have a unique ID and source (e. g. goals, features, constraints, ...)
 
 # Artifacts
 ## config.yaml

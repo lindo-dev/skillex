@@ -45,9 +45,13 @@ if the list is running far past that ("do all of these drive decisions
 later, or are some of these just nice-to-haves?").
 
 For each goal, make sure it's checkable: ask what "achieved" would look
-like if it's vague.
+like if it's vague. Ask its source — the user themselves, a specific
+stakeholder, a referenced standard — rather than assuming it's the user's
+own; see `references/overarching-behaviour.md`.
 
-Write into **Goals**.
+Write each as a row in **Goals**' table with the next available `GOAL-<n>`
+ID (see `references/doc-conventions.md` — IDs are never reused or
+renumbered).
 
 ## Wrap-up
 
