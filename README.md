@@ -14,6 +14,19 @@ for the opposite: every artifact is a document a human can open, read top
 to bottom, and edit by hand if they want to — the skills exist to help you
 write those documents well and keep them consistent, not to hide them.
 
+## Goals
+
+- **Structured but iterative** — some steps are mostly settled early in
+  the project, but the process is built to be revisited, not a one-way
+  pipeline (see `/skillex-revise`).
+- **Human-readable results** — every output is plain markdown a person
+  can read top to bottom, while still being structured enough (frontmatter,
+  stable anchors) for AI tooling to use it too.
+- **Supportive but challenging** — skillex helps you write a good answer,
+  but pushes back on vague, contradictory, or ill-considered input rather
+  than transcribing it as-is (see `references/questioning-style.md` and
+  `references/overarching-behaviour.md`).
+
 ## Phases
 
 | Phase | Skill | Produces |

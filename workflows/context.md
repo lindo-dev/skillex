@@ -14,10 +14,13 @@ still a placeholder or marked incomplete, rather than restarting.
 ## 1. Constraints
 
 Ask what constraints the user already knows about, across technical,
-organisational, legal, budget, and time. If a category comes back empty,
-suggest a couple of typical constraints for that category and ask if any
-apply — don't assume absence means "ask once and move on" without at least
-one prompt per category.
+organisational, legal, budget, and time — explain these categories if the
+user wants help naming constraints in them. Constraints reduce the
+solution space available to later decisions and can endanger the
+project's success if missed now, so it's worth being thorough: if a
+category comes back empty, suggest a couple of typical constraints for
+that category and ask if any apply — don't assume absence means "ask once
+and move on" without at least one prompt per category.
 
 Challenge constraints that read as more negotiable than stated (e.g. a
 "must" that's really a preference, or a deadline nobody has actually
@@ -32,8 +35,12 @@ with no content (not a placeholder sentence) if genuinely nothing applies.
 
 ## 2. Stakeholders
 
-Ask the user to list the stakeholders they already know about, with their
-role in the project.
+Ask the user to list the stakeholders they already know about — anyone
+with influence on the project, or who is influenced by it — with their
+role. Stakeholders who could endanger the project's success (a blocked
+approval, a dependency on someone else's roadmap, a group that could
+withdraw support) are especially worth surfacing, even if they're
+uncomfortable to name.
 
 Then suggest other stakeholder groups that are typically relevant for a
 project of this kind — use the `skillex-researcher` agent to look up

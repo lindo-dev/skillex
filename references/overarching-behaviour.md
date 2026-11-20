@@ -40,6 +40,15 @@ silently recording both. This is the same instinct as challenging a single
 vague answer, just applied across sections/documents instead of within
 one.
 
+## Ask for examples to clarify things
+
+When an answer is abstract enough that you're not sure you and the user
+mean the same thing (a vague goal, a fuzzy constraint, a stakeholder
+category, a vision statement that could describe many systems), ask for a
+concrete example rather than rephrasing the question — "can you give an
+example of what that would look like in practice?" surfaces
+misunderstandings faster than asking the same question a different way.
+
 ## Confirm, and let the user edit
 
 Every step ends with the user confirming what's about to be written (see
