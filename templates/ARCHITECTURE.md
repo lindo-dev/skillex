@@ -27,9 +27,9 @@ references/overarching-behaviour.md). -->
 
 ## Building Blocks
 
-<!-- The major modules/components and their responsibilities and boundaries. Anchor each as `module-<slug>` — see references/doc-conventions.md. -->
+<!-- The major modules/components and their responsibilities and boundaries. Anchor each explicitly as `{ #module-<slug> }` — see references/doc-conventions.md. -->
 
-### module-<slug>: <name>
+### module-<slug>: <name> { #module-<slug> }
 
 - **Responsibility:**
 - **Depends on:**
@@ -42,7 +42,7 @@ references/overarching-behaviour.md). -->
 
 <!-- One entry per significant decision. Keep "Context" honest about the alternatives considered, not just the outcome. -->
 
-### AD-1: <title>
+### AD-1: <title> { #ad-1 }
 
 - **Context:** <!-- the problem/forces at play -->
 - **Decision:** <!-- what was decided -->

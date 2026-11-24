@@ -45,18 +45,31 @@ scheme is needed for `PROJECT.md`.
 Individually-trackable items within a document get a numbered ID instead
 of relying on headings, since there can be any number of them:
 
-- Features: `FEAT-1`, `FEAT-2`, ... as `## FEAT-1: <name>` headings in
-  `FEATURES.md` (anchor `#feat-1`).
+- Features: `FEAT-1`, `FEAT-2`, ... as `## FEAT-1: <name> { #feat-1 }`
+  headings in `FEATURES.md` (anchor `#feat-1`).
 - Goals: `GOAL-1`, `GOAL-2`, ... as table rows in `PROJECT.md`'s Goals
   table.
 - Constraints: `CONSTRAINT-1`, `CONSTRAINT-2`, ... as table rows in
   `PROJECT.md`'s Constraints table.
-- Architectural decisions: `AD-1`, `AD-2`, ... as `## AD-1: <name>`
-  headings in `ARCHITECTURE.md` (anchor `#ad-1`).
-- Building blocks/modules: `## module-<slug>: <name>` headings in
-  `ARCHITECTURE.md` (anchor `#module-<slug>`) — the slug, not a number,
-  is the stable identifier; pick it once and don't rename it just to tidy
-  up.
+- Architectural decisions: `AD-1`, `AD-2`, ... as
+  `### AD-1: <name> { #ad-1 }` headings under `## Architectural Decisions`
+  in `ARCHITECTURE.md` (anchor `#ad-1`).
+- Building blocks/modules: `### module-<slug>: <name> { #module-<slug> }`
+  headings under `## Building Blocks` in `ARCHITECTURE.md` (anchor
+  `#module-<slug>`) — the slug, not a number, is the stable identifier;
+  pick it once and don't rename it just to tidy up.
+
+**Every ID heading carries its anchor explicitly** (`{ #feat-1 }`, rendered
+via mkdocs' `attr_list` extension, enabled in `templates/mkdocs.yml`).
+Without it, renderers derive the anchor from the whole heading —
+`## FEAT-1: Audit order intake` becomes `#feat-1-audit-order-intake` — so
+links to `#feat-1` land at the top of the page instead, and the anchor
+would change whenever the item is renamed. The explicit anchor is always
+just the lowercased ID. When writing a link, check that its target
+heading has one. For a project scaffolded before this rule, add
+`attr_list` to its `mkdocs.yml` and the missing anchors to its existing
+ID headings. That's a formatting fix, not a content revision, so it
+doesn't trigger `needs-revision` propagation.
 - Items under QA: `QA-1`, `QA-2`, ... as table rows in `QA.md`'s Items
   under QA table.
 

@@ -37,7 +37,8 @@ stop at the code structure.
 Write into **Solution Strategy**, **Technology & Frameworks**, **Building
 Blocks** (one `module-<slug>` entry per major component), **Deployment**,
 and **Architectural Decisions** (one `AD-<n>` entry per significant
-decision — see `references/doc-conventions.md` for the ID scheme).
+decision — see `references/doc-conventions.md` for the ID scheme and the
+explicit `{ #ad-<n> }`/`{ #module-<slug> }` heading anchors).
 
 ## 2. UI/UX
 

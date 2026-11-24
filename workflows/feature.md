@@ -37,7 +37,7 @@ Ask its source — the user, a specific stakeholder, derived from a
 particular goal — rather than assuming it's the user's own; see
 `references/overarching-behaviour.md`. Summarize the feature (name,
 summary, source) and let the user correct it before writing it as a new
-`## FEAT-<n>: <name>` entry in `FEATURES.md` (next available number — IDs
+`## FEAT-<n>: <name> { #feat-<n> }` entry in `FEATURES.md` (next available number — IDs
 are never reused or renumbered, see `references/doc-conventions.md`).
 
 ## 4. Loop or stop
