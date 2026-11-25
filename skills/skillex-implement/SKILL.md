@@ -44,7 +44,6 @@ gather the architecture/UI/constraint context it needs, plan and confirm
 with the user, implement and verify, then record what was built. Loop
 until the user says they're done for now.
 
-Test/Verification as a distinct phase is not yet implemented in
-skillex — say so plainly once the user is done, rather than suggesting a
-skill that doesn't exist.
+Suggest `/skillex-test` once the user is done, to verify what was just
+implemented against `QA.md`'s Test Concept and Items under QA.
 </process>

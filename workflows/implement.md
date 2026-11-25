@@ -112,8 +112,8 @@ Run the project's build/test commands (infer from the project —
 and report pass/fail. A failing build or a newly broken test blocks
 marking the artifact `implemented`: fix it, or stop and raise it with the
 user if the fix isn't yours to make. This checks for regressions and
-buildability only — verifying the spec's own correctness in depth is a
-future Test phase's job, not this step's. If there's nothing to run yet
+buildability only — verifying the spec's own correctness in depth is
+`/skillex-test`'s job, not this step's. If there's nothing to run yet
 (first iteration, no test runner configured), say so plainly instead of
 claiming verification happened.
 
@@ -143,7 +143,7 @@ from step 1. If no, move to wrap-up.
 
 ## Wrap-up
 
-Suggest `/skillex-implement` again for the next batch, or `/skillex-specify`
-if more needs specifying first. Test/Verification isn't implemented in
-skillex yet — say so plainly rather than suggesting a skill that doesn't
-exist.
+Suggest `/skillex-test` to verify what was just implemented against
+`QA.md`'s Test Concept and Items under QA. Also mention `/skillex-implement`
+again for the next batch, or `/skillex-specify` if more needs specifying
+first.

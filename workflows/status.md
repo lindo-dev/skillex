@@ -7,8 +7,8 @@ by reading the documents' frontmatter — never from a separate state file.
 
 1. **Scan `docs/`** and read every managed document's frontmatter
    (`context/PROJECT.md`, `design/FEATURES.md`, `design/ARCHITECTURE.md`,
-   `design/UI.md`, `design/QA.md`, every `specs/*.md`), plus `config.yaml`
-   if present.
+   `design/UI.md`, `design/QA.md`, every `specs/*.md`, every
+   `tests/*.md`), plus `config.yaml` if present.
 
 2. **Build a summary**:
    - Context: `PROJECT.md` status, and which of its sections (Idea, Why,
@@ -28,6 +28,12 @@ by reading the documents' frontmatter — never from a separate state file.
      `needs-revision` while already `implemented`/`in-progress` (code may
      be stale). Report as information, not a gap — Implementation is
      explicitly partial too.
+   - Test: count of `TC-*` files by `result` (not-run/pass/fail/blocked),
+     count of `TR-*` reports and the latest one's Verdict, and which
+     `implemented` `UC-*`/`F-*` artifacts have no passing, non-stale
+     `TC-*` yet (unverified — see `workflows/test.md`'s step 1). Report
+     as information, not a gap — Test is explicitly partial too, same as
+     Implementation.
    - `QA.md`'s Feature Requirements section stays a placeholder — note
      plainly that no implemented phase fills it in yet, so empty there is
      expected, not a problem to flag.

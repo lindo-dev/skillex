@@ -36,12 +36,18 @@ scan as `status.md`, then applies this priority order:
    naming the eligible artifact(s). This isn't a completeness gate
    either — a single eligible artifact is enough to start an iteration.
 
-9. **Everything above is clear** → say so plainly: Context, Feature,
-   Design, Specification, and Implementation are all in motion, and the
-   Test phase that would come next isn't implemented in skillex yet.
-   Mention that `/skillex-feature`, `/skillex-specify`, and
-   `/skillex-implement` can all be run again any time to add more. Don't
-   suggest a skill that doesn't exist.
+9. **Any `UC-<n>`/`F-<n>` is `implementation_status: implemented` but
+   unverified** — no `TC-<n>` verifies it with `result: pass`, or every
+   one that does is flagged `needs-revision` (see `workflows/test.md`'s
+   step 1) → suggest `/skillex-test`, naming the unverified artifact(s).
+   Same as step 8, a single eligible artifact is enough to start a round.
+
+10. **Everything above is clear** → say so plainly: Context, Feature,
+    Design, Specification, Implementation, and Test are all in motion,
+    and the Deploy phase that would come next isn't implemented in
+    skillex yet. Mention that `/skillex-feature`, `/skillex-specify`,
+    `/skillex-implement`, and `/skillex-test` can all be run again any
+    time to add more. Don't suggest a skill that doesn't exist.
 
 Only act automatically (run the suggested skill without waiting for
 confirmation) if the user invoked `/skillex-next --auto` or equivalently

@@ -44,7 +44,5 @@ says they're done. Commit when done.
 
 Suggest `/skillex-implement` once at least one artifact is
 `status: approved` — implementation can start on a subset, specification
-doesn't need to be complete first. Test phase is not yet implemented in
-skillex — say so plainly rather than suggesting a skill that doesn't
-exist.
+doesn't need to be complete first.
 </process>

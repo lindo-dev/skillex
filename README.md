@@ -38,8 +38,9 @@ write those documents well and keep them consistent, not to hide them.
 | Design | `/skillex-design` | Architecture (`ARCHITECTURE.md`), UI/UX (`UI.md`), documentation needs (`PROJECT.md`'s Documentation section), test/QA concept (`QA.md`) |
 | Specification | `/skillex-specify` | Use cases, functions, entities, and statemachines (`docs/specs/UC-*.md`/`F-*.md`/`E-*.md`/`ST-*.md`) — repeatable and partial, not a one-time or all-or-nothing gate |
 | Implementation | `/skillex-implement` | Code and the automated tests `QA.md` calls for, for a user-picked subset of approved `UC-*`/`F-*` artifacts — repeatable and partial, same as Specification |
+| Test | `/skillex-test` | Test cases and dated reports (`docs/tests/TC-*.md`/`TR-*.md`) verifying implemented `UC-*`/`F-*` artifacts against `QA.md`'s Test Concept and Items under QA — repeatable and partial, meant to run after every implementation iteration. Never edits `QA.md` itself |
 
-Test comes next but isn't implemented yet — `QA.md`'s Feature
+Deploy comes next but isn't implemented yet. `QA.md`'s Feature
 Requirements section stays a placeholder until a phase fills it in.
 
 Supporting skills:

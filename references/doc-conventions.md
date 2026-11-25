@@ -12,7 +12,7 @@ Every document skillex manages opens with a YAML frontmatter block:
 ```yaml
 ---
 id: PROJECT            # stable identifier, matching the file name
-phase: context          # context | feature | design | specification (further phase values are added as later phases are implemented)
+phase: context          # context | feature | design | specification | test (further phase values are added as later phases are implemented)
 status: draft           # draft | in-review | approved | needs-revision
 updated: 2026-11-20     # ISO date, bump on every substantive edit
 ---
@@ -29,6 +29,15 @@ implementation_status: not-started   # not-started | in-progress | implemented
 
 See "Implementation status on specification artifacts" below for what
 this tracks and how it differs from `status`.
+
+`TC-<n>.md` carries one additional frontmatter field:
+
+```yaml
+result: not-run   # not-run | pass | fail | blocked
+```
+
+See "Test results on test case artifacts" below for what this tracks and
+how it differs from `status`.
 
 `config.yaml` isn't a markdown document and carries no frontmatter — see
 `templates/config.yaml` for its shape. It tracks the project name and any
@@ -81,6 +90,17 @@ under `docs/specs/`, named after their ID with no slug:
 - Entities: `docs/specs/E-1.md`, `E-2.md`, ...
 - Statemachines: `docs/specs/ST-1.md`, `ST-2.md`, ...
 
+Test artifacts follow the same one-file-per-ID pattern, under
+`docs/tests/`:
+
+- Test cases: `docs/tests/TC-1.md`, `TC-2.md`, ... — one per test case,
+  automated or manual, each verifying a specific `UC-<n>`/`F-<n>`.
+- Test reports: `docs/tests/TR-1.md`, `TR-2.md`, ... — one per
+  `/skillex-test` round, a dated, point-in-time record of what was
+  verified and with what result. Never edited after the fact once
+  written (see "Propagating a revision" below) — a later round writes a
+  new `TR-<n>`, it doesn't amend an old one.
+
 Features, Goals, Constraints, and every specification artifact also carry
 a **Source** — see `references/overarching-behaviour.md`'s "Give
 everything a unique ID and a source". Architectural decisions and Items
@@ -94,9 +114,8 @@ dropped in its own entry/row/file instead (a `- **Status:** dropped —
 the reason alongside it), so references elsewhere never go stale
 silently.
 
-Further ID/anchor conventions (for test cases, etc.) will be defined once
-the phases that produce them are implemented — don't invent them ahead of
-that.
+Further ID/anchor conventions will be defined once Deploy, the next
+phase, is implemented — don't invent them ahead of that.
 
 ## Implementation status on specification artifacts
 
@@ -116,6 +135,26 @@ Entities (`E-<n>`) and statemachines (`ST-<n>`) don't get their own
 `implementation_status` — they're realized as part of whichever
 `UC-<n>`/`F-<n>` implements them, so tracking it there is enough.
 
+## Test results on test case artifacts
+
+`TC-<n>.md` carries a frontmatter `result` (`not-run` | `pass` | `fail` |
+`blocked`), set by `/skillex-test` once the test case is actually
+executed (automated run, or a manual step walked through with the
+user). `result` is deliberately separate from the file's frontmatter
+`status`: `status` tracks whether the *test case's definition* is settled
+(draft/in-review/approved/needs-revision — e.g. its Preconditions/Steps/
+Expected Result); `result` tracks what happened the *last time it ran*. A
+test case can be `status: approved` and `result: not-run` at the same
+time (defined, not yet executed this round) — that's expected, not a
+contradiction. `/skillex-test` never silently records a `pass` it didn't
+actually observe (run the command, or get the user's confirmation for a
+manual step) — a deferred manual case stays `not-run`, reported plainly as
+such.
+
+`QA.md` itself is never edited by `/skillex-test` — it's the fixed
+quality contract Design produced. Results live in `TC-<n>` files and the
+`TR-<n>` report, not in `QA.md`.
+
 ## Propagating a revision
 
 When `/skillex-revise` changes a document:
@@ -125,15 +164,21 @@ When `/skillex-revise` changes a document:
 3. For each match, set that file's `status: needs-revision` and append a one-line note under a `## Revision notes` section naming what changed upstream and why it might matter — don't try to guess the fix.
 4. Never silently edit a downstream document on someone else's behalf; `needs-revision` is a flag for a human (or a later skillex skill run) to act on.
 5. If the flagged file is a `UC-<n>`/`F-<n>` with `implementation_status: implemented`, say so explicitly in the revision note (e.g. "already implemented in `src/...` — code may need to change too") and downgrade `implementation_status` to `in-progress` — this is bookkeeping about implementation state, not an edit to the spec's content, so it doesn't conflict with point 4. Leave `not-started`/`in-progress` as they are; there's nothing finished to flag as newly stale.
+6. If the flagged file is a `TC-<n>` with `result: pass`, say so in the note (e.g. "verifies UC-<n>, which just changed — this result can no longer be trusted") and downgrade `result` to `not-run` — same bookkeeping rationale as point 5. Leave `not-run`/`fail`/`blocked` as they are; there's no trustworthy result to invalidate.
 
 `FEATURES.md` is a dependent of `PROJECT.md` (each feature is checked
 against its Goals/Vision). `ARCHITECTURE.md`, `UI.md`, and `QA.md` are
 dependents of both `PROJECT.md` and `FEATURES.md`. Every file under
 `docs/specs/` is a dependent of `FEATURES.md` (via its `Feature:` field)
 and, for use cases/functions, of whichever `E-<n>`/`ST-<n>` files it
-references. `QA.md`'s Feature Requirements section stays an empty
-placeholder — no implemented phase fills it in yet, so finding nothing to
-flag there is expected, not a bug in the search.
+references. Every `TC-<n>` under `docs/tests/` is a dependent of the
+`UC-<n>`/`F-<n>` it verifies (via its `Verifies:` field). `TR-<n>` reports
+are the one exception: they're a dated record of a past round, never
+revised in place — don't flag a `TR-<n>` `needs-revision`; a later
+`/skillex-test` round simply writes a new one. `QA.md`'s Feature
+Requirements section stays an empty placeholder — no implemented phase
+fills it in yet, so finding nothing to flag there is expected, not a bug
+in the search.
 
 ## Human readability over tooling
 

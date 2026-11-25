@@ -17,8 +17,10 @@ workflow follows.
 
 3. **Re-open the relevant interview.** Reuse the questioning approach from
    that section's own workflow (`idea.md`, `context.md`, `feature.md`,
-   `design.md`, or `specify.md`) for just the parts that need to change —
-   don't re-ask settled sections that aren't affected.
+   `design.md`, `specify.md`, or `test.md`) for just the parts that need
+   to change — don't re-ask settled sections that aren't affected. A
+   `TR-<n>` report is never revised this way — it's a dated record of a
+   past round; point the user at running `/skillex-test` again instead.
 
 4. **Apply the change**, bump `updated`, and clear any `## Revision notes`
    section once addressed. Set `status: approved` once the user confirms,
@@ -27,13 +29,16 @@ workflow follows.
 5. **Find what depends on it.** Use the `skillex-consistency-checker` agent
    to search `docs/` for every file referencing the changed section's
    anchor (e.g. `context/PROJECT.md#vision`, `#goals`, or a `FEAT-<n>`/
-   `E-<n>`/`ST-<n>`). Likely dependents: `FEATURES.md` on `PROJECT.md`'s
-   Goals/Vision; `ARCHITECTURE.md`/`UI.md` on `PROJECT.md` and on
-   `FEATURES.md`'s `FEAT-*` entries (via Key Flows); `QA.md`'s Test/
-   Verification Concept on `FEATURES.md`; every `docs/specs/*.md` file on
-   its `FEAT-<n>` and on any `E-<n>`/`ST-<n>` it references. `QA.md`'s
-   Feature Requirements section stays an empty placeholder — no
-   implemented phase fills it in.
+   `E-<n>`/`ST-<n>`/`UC-<n>`/`F-<n>`). Likely dependents: `FEATURES.md` on
+   `PROJECT.md`'s Goals/Vision; `ARCHITECTURE.md`/`UI.md` on `PROJECT.md`
+   and on `FEATURES.md`'s `FEAT-*` entries (via Key Flows); `QA.md`'s
+   Test/Verification Concept on `FEATURES.md`; every `docs/specs/*.md`
+   file on its `FEAT-<n>` and on any `E-<n>`/`ST-<n>` it references;
+   every `TC-<n>` under `docs/tests/` on the `UC-<n>`/`F-<n>` it
+   verifies. `QA.md`'s Feature Requirements section stays an empty
+   placeholder — no implemented phase fills it in. `TR-<n>` reports are
+   never flagged — they're a dated record of a past round, not something
+   to revise in place.
 
 6. **Flag each dependent document**: set its `status: needs-revision` and
    append a `## Revision notes` section with one line naming what changed
@@ -43,7 +48,9 @@ workflow follows.
    the flagged file is a `UC-<n>`/`F-<n>` with `implementation_status:
    implemented`, the agent downgrades it to `in-progress` and says so in
    the note — that's a signal existing code may need to change too, not
-   just the spec text.
+   just the spec text. If it's a `TC-<n>` with `result: pass`, the agent
+   downgrades it to `not-run` the same way — that result can no longer
+   be trusted.
 
 7. **Commit** with message `docs: revise <document> and flag dependents`.
 

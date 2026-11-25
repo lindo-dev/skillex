@@ -79,5 +79,4 @@ artifact(s)`.
 Suggest `/skillex-implement` once at least one `UC-<n>`/`F-<n>` is
 `status: approved` — that's enough to start an implementation iteration.
 Also tell the user they can run `/skillex-specify` again any time to
-specify more. Test phase is not yet implemented in skillex — don't
-suggest a skill that doesn't exist.
+specify more.

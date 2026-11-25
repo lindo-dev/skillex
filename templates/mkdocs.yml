@@ -32,3 +32,6 @@ nav:
       - Functions: []
       - Entities: []
       - Statemachines: []
+  - Tests:
+      - Test Cases: []
+      - Reports: []
