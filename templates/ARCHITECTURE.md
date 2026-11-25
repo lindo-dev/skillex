@@ -34,9 +34,31 @@ references/overarching-behaviour.md). -->
 - **Responsibility:**
 - **Depends on:**
 
-## Deployment
+## Release & Deployment Strategy
 
-<!-- How and where the system runs: environments, hosting, deployment process. -->
+<!-- How the system is versioned, built into a release, promoted through
+environments, and rolled back if something goes wrong. What
+/skillex-release builds against — see references/doc-conventions.md. -->
+
+### Versioning
+
+<!-- The scheme (semver, calendar versioning, build number, ...) and what bumps each part. -->
+
+### Environments
+
+<!-- Where the system runs and how a release moves between environments. -->
+
+| Environment | Purpose | Promoted from |
+|---|---|---|
+| | | |
+
+### Release Process
+
+<!-- How a release is built/packaged, what's automated (CI/CD) vs manual, and what triggers one (continuous, scheduled, on-demand, manual go-ahead). -->
+
+### Rollback
+
+<!-- How to revert a bad release in each environment. -->
 
 ## Architectural Decisions
 

@@ -8,7 +8,7 @@ by reading the documents' frontmatter — never from a separate state file.
 1. **Scan `docs/`** and read every managed document's frontmatter
    (`context/PROJECT.md`, `design/FEATURES.md`, `design/ARCHITECTURE.md`,
    `design/UI.md`, `design/QA.md`, every `specs/*.md`, every
-   `tests/*.md`), plus `config.yaml` if present.
+   `tests/*.md`, every `releases/*.md`), plus `config.yaml` if present.
 
 2. **Build a summary**:
    - Context: `PROJECT.md` status, and which of its sections (Idea, Why,
@@ -34,6 +34,12 @@ by reading the documents' frontmatter — never from a separate state file.
      `TC-*` yet (unverified — see `workflows/test.md`'s step 1). Report
      as information, not a gap — Test is explicitly partial too, same as
      Implementation.
+   - Release: count of `REL-*` files by `deploy_status`
+     (not-deployed/deployed/rolled-back), each one's version and
+     environment, and which verified `UC-*`/`F-*` artifacts aren't yet
+     covered by a still-current `REL-*` (see `workflows/release.md`'s
+     step 1). Report as information, not a gap — Release is explicitly
+     partial too, same as Implementation and Test.
    - `QA.md`'s Feature Requirements section stays a placeholder — note
      plainly that no implemented phase fills it in yet, so empty there is
      expected, not a problem to flag.

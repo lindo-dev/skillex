@@ -45,7 +45,6 @@ automated coverage, define and execute manual cases, validate items
 under QA, generate the report, then record and commit. Loop until the
 user says they're done for now.
 
-Deploy as a distinct phase is not yet implemented in skillex — say so
-plainly once the user is done, rather than suggesting a skill that
-doesn't exist.
+Suggest `/skillex-release` once the user is done, for anything now
+verified and ready to ship.
 </process>

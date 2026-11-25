@@ -15,13 +15,14 @@ path/anchor, and flag each one — per `references/doc-conventions.md`'s
 <approach>
 1. Grep `docs/` for the literal path (and each changed anchor) you were
    given. `FEATURES.md`, `ARCHITECTURE.md`, `UI.md`, `QA.md`, every file
-   under `docs/specs/`, and every `TC-<n>` under `docs/tests/` are all
-   real documents that may reference `PROJECT.md`'s anchors, a
-   `FEAT-<n>`, or (for specs/tests) an `E-<n>`/`ST-<n>`/`UC-<n>`/`F-<n>`.
-   `QA.md`'s Feature Requirements section is still an empty placeholder,
-   so no matches there is expected, not a failure. `TR-<n>` reports are a
-   dated, point-in-time record of a past round — never flag one, even if
-   it mentions the changed path/anchor; a later `/skillex-test` round
+   under `docs/specs/`, every `TC-<n>` under `docs/tests/`, and every
+   `REL-<n>` under `docs/releases/` are all real documents that may
+   reference `PROJECT.md`'s anchors, a `FEAT-<n>`, or (for specs/tests/
+   releases) an `E-<n>`/`ST-<n>`/`UC-<n>`/`F-<n>`. `QA.md`'s Feature
+   Requirements section is still an empty placeholder, so no matches
+   there is expected, not a failure. `TR-<n>` reports are a dated,
+   point-in-time record of a past round — never flag one, even if it
+   mentions the changed path/anchor; a later `/skillex-test` round
    writes a new report instead of revising an old one.
 2. For each match, open the file:
    - Set `status: needs-revision` in its frontmatter.
@@ -40,6 +41,11 @@ path/anchor, and flag each one — per `references/doc-conventions.md`'s
      longer be trusted") and downgrade `result` to `not-run` — same
      bookkeeping rationale. Leave `not-run`/`fail`/`blocked` alone;
      there's no trustworthy result to invalidate.
+   - If the file is a `REL-<n>`, say so in the note (e.g. "includes
+     UC-<n>, which just changed since this release shipped") but leave
+     `deploy_status` untouched — it's a historical fact about what's
+     actually deployed, not a trust flag on a result, so there's nothing
+     to downgrade.
 3. Never edit the body content of a flagged document beyond the note and
    the `implementation_status`/`result` downgrades above — you flag, a
    human (or a later skill run) decides what to actually change.

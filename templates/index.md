@@ -14,8 +14,9 @@ history. Start with [Project Context](context/PROJECT.md).
 | Specification | <!-- n specs --> |
 | Implementation | <!-- n implemented / n in-progress / n not-started --> |
 | Test | <!-- n pass / n fail / n blocked / n not-run; latest TR-<n> verdict --> |
+| Release | <!-- n deployed / n not-deployed / n rolled-back; latest REL-<n> version/environment --> |
 
-<!-- Deploy phase isn't implemented in skillex yet. QA.md's Feature
-Requirements section stays a placeholder until a phase fills it in. -->
+<!-- QA.md's Feature Requirements section stays a placeholder until a
+phase fills it in. -->
 
 <!-- Kept current by /skillex-status; regenerate rather than hand-edit the table. -->

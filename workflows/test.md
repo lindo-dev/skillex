@@ -116,6 +116,6 @@ report together, message `docs(test): verify <scope> and record TR-<n>`.
 
 If the report's verdict is "partial" or "blocked", say so plainly and
 suggest fixing the underlying issue via `/skillex-implement` before
-re-running `/skillex-test`. Otherwise, mention `/skillex-test` can be run
-again any time more gets implemented. Deploy comes next but isn't
-implemented in skillex yet — don't suggest a skill that doesn't exist.
+re-running `/skillex-test`. Otherwise, suggest `/skillex-release` for
+anything now verified, and mention `/skillex-test` can be run again any
+time more gets implemented.

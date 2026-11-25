@@ -49,8 +49,8 @@ Read everything the selected scope touches before planning anything:
   integration isn't feasible yet).
 - `ARCHITECTURE.md` — Technology & Frameworks (the stack to build in),
   Building Blocks (which `module-<slug>` each selected item belongs to;
-  if none fits, this becomes part of the plan in step 3), Deployment, and
-  any relevant `AD-<n>`.
+  if none fits, this becomes part of the plan in step 3), Release &
+  Deployment Strategy, and any relevant `AD-<n>`.
 - `UI.md` — Principles, Style, Default Behaviours, and the matching Key
   Flow, for anything user-facing.
 - `QA.md`'s Test Concept — which test levels apply, who writes them, and

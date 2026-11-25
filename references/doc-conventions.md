@@ -12,7 +12,7 @@ Every document skillex manages opens with a YAML frontmatter block:
 ```yaml
 ---
 id: PROJECT            # stable identifier, matching the file name
-phase: context          # context | feature | design | specification | test (further phase values are added as later phases are implemented)
+phase: context          # context | feature | design | specification | test | release
 status: draft           # draft | in-review | approved | needs-revision
 updated: 2026-11-20     # ISO date, bump on every substantive edit
 ---
@@ -38,6 +38,15 @@ result: not-run   # not-run | pass | fail | blocked
 
 See "Test results on test case artifacts" below for what this tracks and
 how it differs from `status`.
+
+`REL-<n>.md` carries one additional frontmatter field:
+
+```yaml
+deploy_status: not-deployed   # not-deployed | deployed | rolled-back
+```
+
+See "Deployment status on release artifacts" below for what this tracks
+and how it differs from `status`.
 
 `config.yaml` isn't a markdown document and carries no frontmatter — see
 `templates/config.yaml` for its shape. It tracks the project name and any
@@ -101,6 +110,16 @@ Test artifacts follow the same one-file-per-ID pattern, under
   written (see "Propagating a revision" below) — a later round writes a
   new `TR-<n>`, it doesn't amend an old one.
 
+Release artifacts follow the same pattern, under `docs/releases/`:
+
+- Releases: `docs/releases/REL-1.md`, `REL-2.md`, ... — one per
+  `/skillex-release` round, bundling a set of verified `UC-<n>`/`F-<n>`
+  into a version, with its changelog, build record, and (if deployed)
+  deployment record. Its `deploy_status` can change after the fact as
+  the actual deployment state changes (e.g. `deployed` → `rolled-back`)
+  — see "Deployment status on release artifacts" below — but its Scope
+  and Changelog, once written, are a historical record like `TR-<n>`.
+
 Features, Goals, Constraints, and every specification artifact also carry
 a **Source** — see `references/overarching-behaviour.md`'s "Give
 everything a unique ID and a source". Architectural decisions and Items
@@ -114,8 +133,8 @@ dropped in its own entry/row/file instead (a `- **Status:** dropped —
 the reason alongside it), so references elsewhere never go stale
 silently.
 
-Further ID/anchor conventions will be defined once Deploy, the next
-phase, is implemented — don't invent them ahead of that.
+Release is the last phase skillex currently implements — there's no
+further phase these conventions need to anticipate.
 
 ## Implementation status on specification artifacts
 
@@ -155,6 +174,32 @@ such.
 quality contract Design produced. Results live in `TC-<n>` files and the
 `TR-<n>` report, not in `QA.md`.
 
+## Deployment status on release artifacts
+
+`REL-<n>.md` carries a frontmatter `deploy_status` (`not-deployed` |
+`deployed` | `rolled-back`), set by `/skillex-release`. `deploy_status`
+is deliberately separate from the file's frontmatter `status`: `status`
+tracks whether the *release record itself* is settled (draft/in-review/
+approved/needs-revision — its Scope, Changelog, Build section);
+`deploy_status` tracks what's actually true of the running system right
+now. A release can be `status: approved` and `deploy_status:
+not-deployed` at the same time — built and recorded, but the user chose
+not to deploy it yet, which is a valid outcome of `/skillex-release`, not
+an incomplete one. Unlike `implementation_status`/`result`,
+`deploy_status` is not a trustworthiness flag on a past result — it's a
+live fact that can legitimately change after the record was written
+(`deployed` → `rolled-back` if the release is later rolled back), and
+`/skillex-release` updates it in place when that happens rather than
+writing a new `REL-<n>` for the same release. `/skillex-release` never
+records `deployed` without having actually run the deployment (or the
+user confirming they did) — a built-but-undeployed release stays
+`not-deployed`, reported plainly as such.
+
+Only a `UC-<n>`/`F-<n>` verified by `/skillex-test` (see "Test results on
+test case artifacts" above) is eligible for a release's Scope —
+`/skillex-release` doesn't ship something `/skillex-test` hasn't signed
+off on.
+
 ## Propagating a revision
 
 When `/skillex-revise` changes a document:
@@ -165,6 +210,7 @@ When `/skillex-revise` changes a document:
 4. Never silently edit a downstream document on someone else's behalf; `needs-revision` is a flag for a human (or a later skillex skill run) to act on.
 5. If the flagged file is a `UC-<n>`/`F-<n>` with `implementation_status: implemented`, say so explicitly in the revision note (e.g. "already implemented in `src/...` — code may need to change too") and downgrade `implementation_status` to `in-progress` — this is bookkeeping about implementation state, not an edit to the spec's content, so it doesn't conflict with point 4. Leave `not-started`/`in-progress` as they are; there's nothing finished to flag as newly stale.
 6. If the flagged file is a `TC-<n>` with `result: pass`, say so in the note (e.g. "verifies UC-<n>, which just changed — this result can no longer be trusted") and downgrade `result` to `not-run` — same bookkeeping rationale as point 5. Leave `not-run`/`fail`/`blocked` as they are; there's no trustworthy result to invalidate.
+7. If the flagged file is a `REL-<n>`, say so in the note (e.g. "includes UC-<n>, which just changed since this release shipped — a follow-up release may be needed") but leave `deploy_status` untouched — it's a historical fact about what's actually running, not a trust flag on a result, so there's nothing to downgrade. A human decides whether that warrants a new release or a rollback.
 
 `FEATURES.md` is a dependent of `PROJECT.md` (each feature is checked
 against its Goals/Vision). `ARCHITECTURE.md`, `UI.md`, and `QA.md` are
@@ -172,13 +218,14 @@ dependents of both `PROJECT.md` and `FEATURES.md`. Every file under
 `docs/specs/` is a dependent of `FEATURES.md` (via its `Feature:` field)
 and, for use cases/functions, of whichever `E-<n>`/`ST-<n>` files it
 references. Every `TC-<n>` under `docs/tests/` is a dependent of the
-`UC-<n>`/`F-<n>` it verifies (via its `Verifies:` field). `TR-<n>` reports
-are the one exception: they're a dated record of a past round, never
-revised in place — don't flag a `TR-<n>` `needs-revision`; a later
-`/skillex-test` round simply writes a new one. `QA.md`'s Feature
-Requirements section stays an empty placeholder — no implemented phase
-fills it in yet, so finding nothing to flag there is expected, not a bug
-in the search.
+`UC-<n>`/`F-<n>` it verifies (via its `Verifies:` field). Every `REL-<n>`
+under `docs/releases/` is a dependent of every `UC-<n>`/`F-<n>` in its
+Scope. `TR-<n>` reports are the one exception: they're a dated record of
+a past round, never revised in place — don't flag a `TR-<n>`
+`needs-revision`; a later `/skillex-test` round simply writes a new one.
+`QA.md`'s Feature Requirements section stays an empty placeholder — no
+implemented phase fills it in yet, so finding nothing to flag there is
+expected, not a bug in the search.
 
 ## Human readability over tooling
 

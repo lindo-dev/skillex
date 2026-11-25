@@ -39,9 +39,11 @@ write those documents well and keep them consistent, not to hide them.
 | Specification | `/skillex-specify` | Use cases, functions, entities, and statemachines (`docs/specs/UC-*.md`/`F-*.md`/`E-*.md`/`ST-*.md`) — repeatable and partial, not a one-time or all-or-nothing gate |
 | Implementation | `/skillex-implement` | Code and the automated tests `QA.md` calls for, for a user-picked subset of approved `UC-*`/`F-*` artifacts — repeatable and partial, same as Specification |
 | Test | `/skillex-test` | Test cases and dated reports (`docs/tests/TC-*.md`/`TR-*.md`) verifying implemented `UC-*`/`F-*` artifacts against `QA.md`'s Test Concept and Items under QA — repeatable and partial, meant to run after every implementation iteration. Never edits `QA.md` itself |
+| Release | `/skillex-release` | Dated release records (`docs/releases/REL-*.md`) bundling verified `UC-*`/`F-*` artifacts into a version, built/packaged per `ARCHITECTURE.md`'s Release & Deployment Strategy, with an optional deploy (and rollback) step gated behind the user's explicit go-ahead — repeatable and partial, same as Test |
 
-Deploy comes next but isn't implemented yet. `QA.md`'s Feature
-Requirements section stays a placeholder until a phase fills it in.
+Release is the last phase skillex currently implements. `QA.md`'s
+Feature Requirements section stays a placeholder until a phase fills it
+in.
 
 Supporting skills:
 

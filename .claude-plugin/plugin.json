@@ -1,7 +1,7 @@
 {
   "name": "skillex",
-  "version": "0.1.7",
-  "description": "Spec-driven software development workflow, producing human-readable markdown as the source of truth, version-controlled in git and browsable via mkdocs. Currently implements Init, Idea, Context, Feature, Design, Specification, Implementation, and Test; Deploy is scaffolded but not yet built.",
+  "version": "0.1.8",
+  "description": "Spec-driven software development workflow, producing human-readable markdown as the source of truth, version-controlled in git and browsable via mkdocs. Currently implements Init, Idea, Context, Feature, Design, Specification, Implementation, Test, and Release — its full phase set.",
   "author": {
     "name": "Steffen Lindemann"
   },

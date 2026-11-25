@@ -31,14 +31,28 @@ Ask for preferred technical components (frameworks, libraries, languages).
 If the user doesn't have an opinion or something relevant seems to be
 missing, research and suggest options — challenge these the same way.
 
-Also cover deployment (where/how the system runs) — don't let architecture
-stop at the code structure.
+Also cover the release and deployment strategy — don't let architecture
+stop at the code structure:
+
+- **Versioning** — what scheme (semver, calendar versioning, build
+  number, ...) and what bumps each part.
+- **Environments** — where the system runs (dev/staging/production or
+  equivalent) and how a release is promoted from one to the next.
+- **Release process** — how a release is built/packaged, what's
+  automated (CI/CD) vs. manual, and what triggers one (continuous,
+  scheduled, on-demand, a manual go-ahead).
+- **Rollback** — how to revert a bad release in each environment.
+
+Challenge these the same way as the rest of architecture — e.g. a
+"continuous deployment to production" answer with no rollback plan is
+worth questioning.
 
 Write into **Solution Strategy**, **Technology & Frameworks**, **Building
-Blocks** (one `module-<slug>` entry per major component), **Deployment**,
-and **Architectural Decisions** (one `AD-<n>` entry per significant
-decision — see `references/doc-conventions.md` for the ID scheme and the
-explicit `{ #ad-<n> }`/`{ #module-<slug> }` heading anchors).
+Blocks** (one `module-<slug>` entry per major component), **Release &
+Deployment Strategy**, and **Architectural Decisions** (one `AD-<n>`
+entry per significant decision — see `references/doc-conventions.md` for
+the ID scheme and the explicit `{ #ad-<n> }`/`{ #module-<slug> }` heading
+anchors).
 
 ## 2. UI/UX
 

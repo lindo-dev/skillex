@@ -20,9 +20,8 @@ project that will be developed with skillex.
    docs/design/
    docs/specs/
    docs/tests/
+   docs/releases/
    ```
-   (`docs/deploy/` would belong to the Deploy phase, which isn't
-   implemented yet — don't pre-create it.)
 
 4. **Copy templates**, filling in what's already known (today's date for
    `updated`, the project name where templates reference it) and leaving
@@ -32,11 +31,13 @@ project that will be developed with skillex.
    `ARCHITECTURE.md`, `UI.md`, `QA.md`'s Test/Verification Concept and
    Items under QA, and `PROJECT.md`'s Documentation section,
    `/skillex-specify` creates `docs/specs/UC-*.md`/`F-*.md`/`E-*.md`/
-   `ST-*.md` on demand, and `/skillex-test` creates
-   `docs/tests/TC-*.md`/`TR-*.md` on demand (no fixed file to scaffold
-   ahead of time for either, so nothing is copied into `docs/specs/` or
-   `docs/tests/` now). `QA.md`'s Feature Requirements section stays a
-   placeholder — no implemented phase fills it in yet:
+   `ST-*.md` on demand, `/skillex-test` creates
+   `docs/tests/TC-*.md`/`TR-*.md` on demand, and `/skillex-release`
+   creates `docs/releases/REL-*.md` on demand (no fixed file to scaffold
+   ahead of time for any of these, so nothing is copied into
+   `docs/specs/`, `docs/tests/`, or `docs/releases/` now). `QA.md`'s
+   Feature Requirements section stays a placeholder — no implemented
+   phase fills it in yet:
    - `templates/PROJECT.md` → `docs/context/PROJECT.md`
    - `templates/FEATURES.md` → `docs/design/FEATURES.md`
    - `templates/ARCHITECTURE.md` → `docs/design/ARCHITECTURE.md`
