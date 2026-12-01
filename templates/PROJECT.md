@@ -41,7 +41,7 @@ updated: <!-- YYYY-MM-DD -->
 
 ## Stakeholders
 
-| Name / Group | Role | Interest | Influence | Contact |
+| ID | Name / Group | Interest | Influence | Contact |
 |---|---|---|---|---|
 | | | | | |
 
@@ -51,9 +51,9 @@ updated: <!-- YYYY-MM-DD -->
 
 <!-- Other systems this system sends data to, receives data from, or otherwise depends on / is depended on by. -->
 
-| System | Direction | Nature of interface | Notes |
-|---|---|---|---|
-| | | | |
+| ID | System | Direction | Nature of interface | Description |
+|---|---|---|---|---|
+| | | | | |
 
 ## Documentation
 
@@ -65,6 +65,6 @@ references/doc-conventions.md for the full schema. -->
 
 <!-- Filled in by /skillex-design: which documentation this project needs to produce (user manual, admin manual, API reference, ...) and in what format. What /skillex-implement must produce and /skillex-test's Items-under-QA checks may verify. -->
 
-| Document | Audience / Purpose | Format |
-|---|---|---|
-| | | |
+| ID | Document | Audience / Purpose | Format |
+|---|---|---|---|
+| | | | |

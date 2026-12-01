@@ -77,9 +77,11 @@ wants help. Ask the format for each (markdown, PDF, in-app help, etc.).
 
 Write into `PROJECT.md`'s **Documentation** section, below the scaffolded
 note about skillex's own docs, as a table of what's needed and in what
-format. This list is what `/skillex-implement` draws on when deciding
-whether a built artifact's scope touches a documentation deliverable, and
-what `/skillex-test`'s Items-under-QA checks may verify.
+format, with the next available `DOC-<n>` ID (see
+`references/doc-conventions.md`). This list is what `/skillex-implement`
+draws on when deciding whether a built artifact's scope touches a
+documentation deliverable, and what `/skillex-test`'s Items-under-QA
+checks may verify.
 
 ## 4. Test / Quality / Verification
 

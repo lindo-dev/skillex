@@ -69,6 +69,12 @@ of relying on headings, since there can be any number of them:
   table.
 - Constraints: `CONSTRAINT-1`, `CONSTRAINT-2`, ... as table rows in
   `PROJECT.md`'s Constraints table.
+- Stakeholders: `STAKEHOLDER-1`, `STAKEHOLDER-2`, ... as table rows in
+  `PROJECT.md`'s Stakeholders table.
+- Interfaces: `IFACE-1`, `IFACE-2`, ... as table rows in `PROJECT.md`'s
+  Up-/Downstream Systems & Interfaces table.
+- Documentation deliverables: `DOC-1`, `DOC-2`, ... as table rows in
+  `PROJECT.md`'s Documentation table.
 - Architectural decisions: `AD-1`, `AD-2`, ... as
   `### AD-1: <name> { #ad-1 }` headings under `## Architectural Decisions`
   in `ARCHITECTURE.md` (anchor `#ad-1`).
@@ -124,7 +130,13 @@ Features, Goals, Constraints, and every specification artifact also carry
 a **Source** — see `references/overarching-behaviour.md`'s "Give
 everything a unique ID and a source". Architectural decisions and Items
 under QA don't: an AD's `Context`/`Decision` fields already capture the
-rationale, and a QA item's Owner already covers who's responsible for it.
+rationale, and a QA item's Owner already covers who's responsible for
+it. Stakeholders, Interfaces, and Documentation deliverables don't
+either — each row is a direct, self-evident fact the user states (who a
+stakeholder is, what system it integrates with, what documentation is
+needed), not something that was derived from elsewhere or could carry a
+different source with different weight, the way a goal or constraint
+can.
 
 IDs are never reused or renumbered, even if the item is dropped — mark it
 dropped in its own entry/row/file instead (a `- **Status:** dropped —

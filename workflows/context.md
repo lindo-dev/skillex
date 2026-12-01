@@ -40,11 +40,11 @@ category where genuinely nothing applies.
 ## 2. Stakeholders
 
 Ask the user to list the stakeholders they already know about — anyone
-with influence on the project, or who is influenced by it — with their
-role. Stakeholders who could endanger the project's success (a blocked
-approval, a dependency on someone else's roadmap, a group that could
-withdraw support) are especially worth surfacing, even if they're
-uncomfortable to name.
+with influence on the project, or who is influenced by it. Stakeholders
+who could endanger the project's success (a blocked approval, a
+dependency on someone else's roadmap, a group that could withdraw
+support) are especially worth surfacing, even if they're uncomfortable
+to name.
 
 Then suggest other stakeholder groups that are typically relevant for a
 project of this kind — use the `skillex-researcher` agent to look up
@@ -58,11 +58,13 @@ don't spend a research round-trip on the obvious.
 Present suggestions as options to accept/adapt/dismiss, never add
 unconfirmed.
 
-Ask whether the user also wants to capture **influence** and **contact
-details** for each stakeholder, or keep it to name + role. Respect either
-choice — don't pad the table with empty columns if they decline.
+Ask whether the user also wants to capture **interest**, **influence**,
+and **contact details** for each stakeholder, or keep it to the name
+alone. Respect either choice — don't pad the table with empty columns if
+they decline.
 
-Write the table into **Stakeholders**.
+Write the table into **Stakeholders**, with the next available
+`STAKEHOLDER-<n>` ID (see `references/doc-conventions.md`).
 
 ## 3. Up-/Downstream Systems & Interfaces
 
@@ -73,7 +75,8 @@ If the domain is specialized, the `skillex-researcher` agent can suggest
 interfaces that are standard for it (e.g. payment gateways, EDI formats) —
 same rule as stakeholders: only spend the round-trip if it's not obvious.
 
-Write into **Up-/Downstream Systems & Interfaces**.
+Write into **Up-/Downstream Systems & Interfaces**, with the next
+available `IFACE-<n>` ID (see `references/doc-conventions.md`).
 
 ## Wrap-up
 
