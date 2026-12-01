@@ -25,8 +25,10 @@ postconditions. Which `FEAT-<n>` does it belong to? Ask which entities it
 reads or writes, and whether any of those changes are a state transition.
 
 **Function** — ask what triggers it (a scheduled batch, an event
-listener, called from a use case) and what it does. Same entity/
-state-change questions as a use case.
+listener, called from a use case), then the same shape of questions as a
+use case: the main scenario, any alternative scenarios branching off it,
+the preconditions, and the postconditions. Which `FEAT-<n>` does it
+belong to? Same entity/state-change questions as a use case too.
 
 **Entity** — ask for its attributes: name, type, constraints (length,
 min/max, ...), cardinality. Ask whether it has state that changes over

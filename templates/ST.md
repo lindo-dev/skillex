@@ -11,9 +11,9 @@ updated: <!-- YYYY-MM-DD -->
 
 ## States
 
-| State | Reachable From | Reachable To |
-|---|---|---|
-| | | |
+| ID | State | Reachable From | Reachable To |
+|---|---|---|---|
+| | | | |
 
 ## Used By
 

@@ -96,6 +96,10 @@ ID headings. That's a formatting fix, not a content revision, so it
 doesn't trigger `needs-revision` propagation.
 - Items under QA: `QA-1`, `QA-2`, ... as table rows in `QA.md`'s Items
   under QA table.
+- Entity attributes and statemachine states: a bare number (`1`, `2`,
+  ...) as the `ID` column in each `E-<n>`/`ST-<n>` file's own Attributes/
+  States table — scoped to that one file, not a project-wide scheme,
+  since nothing outside the file references them.
 
 Specification artifacts go one step further and each get their own file
 under `docs/specs/`, named after their ID with no slug:

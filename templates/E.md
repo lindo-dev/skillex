@@ -11,9 +11,9 @@ updated: <!-- YYYY-MM-DD -->
 
 ## Attributes
 
-| Name | Type | Constraints | Cardinality |
-|---|---|---|---|
-| | | | |
+| ID | Name | Type | Constraints | Cardinality |
+|---|---|---|---|---|
+| | | | | |
 
 ## Statemachine
 

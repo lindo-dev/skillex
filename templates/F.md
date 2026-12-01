@@ -9,11 +9,29 @@ updated: <!-- YYYY-MM-DD -->
 # F-<!-- n -->: <name>
 
 - **Trigger:** <!-- e.g. scheduled batch, event listener, called from UC-<n> -->
+- **Feature:** <!-- FEAT-<n> this function belongs to -->
 - **Source:** <!-- who/what this came from -->
 
-## Description
+## Preconditions
 
-<!-- What this function does, since it isn't part of a use case's user-facing flow. -->
+<!-- What must be true before this function can start. -->
+
+## Main Scenario
+
+1.
+
+## Alternative Scenarios
+
+<!-- Branches off the main scenario: what triggers each one, which step it
+diverges from, and where it rejoins the main scenario or ends. Leave
+empty if there are none. -->
+
+- **<name>** (branches from step <n>):
+  1.
+
+## Postconditions
+
+<!-- What's true once the function completes successfully. -->
 
 ## Entities Used
 

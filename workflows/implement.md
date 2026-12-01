@@ -67,11 +67,10 @@ stack or structure to build against yet.
 For each selected artifact (or a shared plan for several that clearly
 belong together, e.g. the same module), draft a concrete implementation
 plan before writing any code: files to add or change, how the
-Preconditions/Main Scenario/Alternative Scenarios/Postconditions (or
-Description, for a function) map to code, which `module-<slug>` it lives
-in (proposing a new one or an extension if step 2 found no fit — don't
-invent architecture silently), and the order of work if several
-artifacts are in scope. If a codebase
+Preconditions/Main Scenario/Alternative Scenarios/Postconditions map to
+code, which `module-<slug>` it lives in (proposing a new one or an
+extension if step 2 found no fit — don't invent architecture silently),
+and the order of work if several artifacts are in scope. If a codebase
 already exists, follow its conventions; if this is the first
 implementation work in the project, the plan includes bootstrapping the
 chosen stack.
@@ -89,9 +88,9 @@ rather than only updating state once everything is finished.
 
 For each selected artifact:
 
-- Write the code for its Main Scenario/Alternative Scenarios/Description,
-  covering the Entities Used and any State Changes against the
-  referenced `ST-<n>`. Create the entity in code too if it doesn't exist
+- Write the code for its Main Scenario/Alternative Scenarios, covering
+  the Entities Used and any State Changes against the referenced
+  `ST-<n>`. Create the entity in code too if it doesn't exist
   yet — don't implement behavior against data that isn't there.
 - Respect `PROJECT.md`'s Constraints and, for anything user-facing,
   `UI.md`'s Style/Default Behaviours.
