@@ -11,9 +11,9 @@ by reading the documents' frontmatter — never from a separate state file.
    `tests/*.md`, every `releases/*.md`), plus `config.yaml` if present.
 
 2. **Build a summary**:
-   - Context: `PROJECT.md` status, and which of its sections (Idea, Why,
-     Vision, Goals, Constraints, Stakeholders, Interfaces) are still
-     placeholders/deferred.
+   - Context: `PROJECT.md` status, and which of its sections (Idea,
+     Motivation, Vision, Goals, Constraints, Stakeholders, Interfaces)
+     are still placeholders/deferred.
    - Feature: `FEATURES.md` status and count of `FEAT-*` entries.
    - Design: status of `ARCHITECTURE.md` (count of `AD-*`/modules), `UI.md`,
      `PROJECT.md`'s Documentation table, and `QA.md`'s Test/Verification

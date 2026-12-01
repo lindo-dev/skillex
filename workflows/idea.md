@@ -1,6 +1,6 @@
 # Workflow: Idea
 
-Goal: fill in the **Idea**, **Why**, **Vision**, and **Goals** sections of
+Goal: fill in the **Idea**, **Motivation**, **Vision**, and **Goals** sections of
 `docs/context/PROJECT.md` through a guided interview. Follow
 `references/questioning-style.md` and `references/overarching-behaviour.md`
 throughout.
@@ -11,7 +11,7 @@ that's still a placeholder or marked incomplete, rather than restarting.
 ## 1. Idea
 
 Ask what the user wants to build, and separately, why they want to build
-it — don't accept a purely technical answer as the "why" (e.g. "because
+it — don't accept a purely technical answer as the "motivation" (e.g. "because
 there's no tool for X" is a "what's missing", not a motivation; dig one
 level further: who feels that pain, and what does it cost them).
 
@@ -23,7 +23,7 @@ if the domain is specialized enough that you're not confident from your own
 knowledge) — surface what you find and ask whether building something new
 is still the right call, don't just assert it is.
 
-Write the confirmed idea and reasons into the **Idea** / **Why** sections.
+Write the confirmed idea and reasons into the **Idea** / **Motivation** sections.
 
 ## 2. Vision
 
@@ -37,12 +37,15 @@ Write into **Vision**.
 
 ## 3. Goals
 
-Ask for the main goals. If the user wants help, explain the common goal
-categories (business/organisational, user/customer, technical) and walk
-through each category asking if there's a goal there — skip categories the
-user says don't apply. Aim for three to ten goals total; push back gently
-if the list is running far past that ("do all of these drive decisions
-later, or are some of these just nice-to-haves?").
+Ask for the main goals. If the user wants help, explain what a goal is
+and how it is defined, then list the common goal categories —
+business/organisational (costs, quality, revenue), user/customer
+(satisfaction, usability, retention), technical (performance,
+reliability, maintainability) — and walk through each category asking
+if there's a goal there — skip categories the user says don't apply.
+Aim for three to ten goals total; push back gently if the list is
+running far past that ("do all of these drive decisions later, or are
+some of these just nice-to-haves?").
 
 For each goal, make sure it's checkable: ask what "achieved" would look
 like if it's vague. Ask its source — the user themselves, a specific
@@ -55,7 +58,7 @@ renumbered).
 
 ## Wrap-up
 
-Once Idea, Why, Vision, and Goals all have content or an explicit
+Once Idea, Motivation, Vision, and Goals all have content or an explicit
 "deferred" note, bump `updated` in the frontmatter. Leave `status: draft`
 if Context (Constraints/Stakeholders/Interfaces) is still empty — the
 document as a whole isn't `approved` until both phases are done — and

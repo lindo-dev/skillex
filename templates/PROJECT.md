@@ -11,7 +11,7 @@ updated: <!-- YYYY-MM-DD -->
 
 <!-- What is being built, in a few sentences. -->
 
-## Why
+## Motivation
 
 <!-- The motivation / reasons behind building it. What happens if it doesn't get built? -->
 

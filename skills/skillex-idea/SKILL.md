@@ -13,7 +13,7 @@ allowed-tools:
 ---
 
 <objective>
-Fill in the **Idea**, **Why**, **Vision**, and **Goals** sections of
+Fill in the **Idea**, **Motivation**, **Vision**, and **Goals** sections of
 `docs/context/PROJECT.md` through a guided interview. Resume from the first
 incomplete section if the file already has content.
 </objective>

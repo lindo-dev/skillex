@@ -32,7 +32,7 @@ write those documents well and keep them consistent, not to hide them.
 | Phase | Skill | Produces |
 |---|---|---|
 | Project init | `/skillex-init` | `docs/` tree, `config.yaml`, `mkdocs.yml` |
-| Idea | `/skillex-idea` | Idea, Why, Vision, Goals in `docs/context/PROJECT.md` |
+| Idea | `/skillex-idea` | Idea, Motivation, Vision, Goals in `docs/context/PROJECT.md` |
 | Context | `/skillex-context` | Constraints, Stakeholders, Interfaces in `docs/context/PROJECT.md` |
 | Feature | `/skillex-feature` | One or more `FEAT-*` entries in `docs/design/FEATURES.md` — repeatable, not a one-time gate |
 | Design | `/skillex-design` | Architecture (`ARCHITECTURE.md`), UI/UX (`UI.md`), documentation needs (`PROJECT.md`'s Documentation section), test/QA concept (`QA.md`) |
