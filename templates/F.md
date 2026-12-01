@@ -17,11 +17,15 @@ updated: <!-- YYYY-MM-DD -->
 
 ## Entities Used
 
-<!-- Which E-<n> entities this function reads or writes. -->
+<!-- E-<n> entities this function reads or writes. -->
+
+-
 
 ## State Changes
 
-<!-- Any entity state changes this function causes, and the ST-<n> statemachine that defines them. Leave empty if none. -->
+<!-- Entity state changes this function causes, and the ST-<n> statemachine that defines them. Leave empty if none. -->
+
+-
 
 ## Implementation
 
@@ -31,6 +35,5 @@ stands — separate from this file's `status`, which is about the
 specification being approved, not about code existing (see
 references/doc-conventions.md). -->
 
-- **Files:** <!-- source files that implement this -->
 - **Tests:** <!-- test files/cases covering this -->
 - **Notes:** <!-- deviations from the spec, open follow-ups, or TODOs -->

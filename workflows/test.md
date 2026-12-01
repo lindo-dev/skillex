@@ -44,9 +44,9 @@ yes`:
   pass/fail.
 - If a Level that should apply and is `Automated?: yes` has no
   corresponding test at all, that's a gap: ask the user whether to write
-  the missing test now (do so, following the artifact's Steps/
-  Postconditions) or log it as a known gap for the report — don't
-  silently skip it either way.
+  the missing test now (do so, following the artifact's Main
+  Scenario/Alternative Scenarios/Postconditions) or log it as a known gap
+  for the report — don't silently skip it either way.
 
 Create or update one `TC-<n>` per test validated (`Level` matching the
 Test Concept row, `Automated: yes`, `Verifies:` the artifact), with
@@ -57,7 +57,8 @@ Result`/frontmatter `result` set from what actually ran.
 
 For every Level in `QA.md`'s Test Concept that applies to this scope and
 is manual (not `Automated?: yes`), derive concrete test case steps from
-the artifact's own Preconditions/Steps/Postconditions/State Changes.
+the artifact's own Preconditions/Main Scenario/Alternative
+Scenarios/Postconditions/State Changes.
 Confirm the steps with the user before writing them (`Confirm before
 writing` in `questioning-style.md`), then walk through actually
 performing it now: ask the user to carry out the steps and report what

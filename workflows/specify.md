@@ -18,10 +18,11 @@ time is fine.
 
 ## 2. Gather the artifact
 
-**Use case** — ask for the steps an actor takes, the preconditions, and
-the postconditions. Which `FEAT-<n>` does it belong to? Ask which
-entities it reads or writes, and whether any of those changes are a state
-transition.
+**Use case** — ask for the main scenario (the steps an actor takes when
+nothing goes off the happy path), any alternative scenarios that branch
+off it (and where each one rejoins or ends), the preconditions, and the
+postconditions. Which `FEAT-<n>` does it belong to? Ask which entities it
+reads or writes, and whether any of those changes are a state transition.
 
 **Function** — ask what triggers it (a scheduled batch, an event
 listener, called from a use case) and what it does. Same entity/

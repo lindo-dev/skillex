@@ -15,9 +15,18 @@ updated: <!-- YYYY-MM-DD -->
 
 <!-- What must be true before this use case can start. -->
 
-## Steps
+## Main Scenario
 
 1.
+
+## Alternative Scenarios
+
+<!-- Branches off the main scenario: what triggers each one, which step it
+diverges from, and where it rejoins the main scenario or ends. Leave
+empty if there are none. -->
+
+- **<name>** (branches from step <n>):
+  1.
 
 ## Postconditions
 
@@ -25,11 +34,15 @@ updated: <!-- YYYY-MM-DD -->
 
 ## Entities Used
 
-<!-- Which E-<n> entities this use case reads or writes. -->
+<!-- E-<n> entities this use case reads or writes. -->
+
+-
 
 ## State Changes
 
-<!-- Any entity state changes this use case causes, and the ST-<n> statemachine that defines them. Leave empty if none. -->
+<!-- Entity state changes this use case causes, and the ST-<n> statemachine that defines them. Leave empty if none. -->
+
+-
 
 ## Implementation
 
@@ -39,6 +52,5 @@ stands — separate from this file's `status`, which is about the
 specification being approved, not about code existing (see
 references/doc-conventions.md). -->
 
-- **Files:** <!-- source files that implement this -->
 - **Tests:** <!-- test files/cases covering this -->
 - **Notes:** <!-- deviations from the spec, open follow-ups, or TODOs -->

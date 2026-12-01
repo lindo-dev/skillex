@@ -152,7 +152,7 @@ further phase these conventions need to anticipate.
 
 `UC-<n>.md` and `F-<n>.md` each carry a frontmatter `implementation_status`
 (`not-started` | `in-progress` | `implemented`), set by `/skillex-implement`,
-and an **Implementation** body section (Files/Tests/Notes) it fills in
+and an **Implementation** body section (Tests/Notes) it fills in
 alongside that field. `implementation_status` is deliberately separate
 from the file's frontmatter `status`: `status` tracks whether the
 *specification* is settled (draft/in-review/approved/needs-revision);

@@ -67,10 +67,11 @@ stack or structure to build against yet.
 For each selected artifact (or a shared plan for several that clearly
 belong together, e.g. the same module), draft a concrete implementation
 plan before writing any code: files to add or change, how the
-Preconditions/Steps/Postconditions (or Description, for a function) map
-to code, which `module-<slug>` it lives in (proposing a new one or an
-extension if step 2 found no fit — don't invent architecture silently),
-and the order of work if several artifacts are in scope. If a codebase
+Preconditions/Main Scenario/Alternative Scenarios/Postconditions (or
+Description, for a function) map to code, which `module-<slug>` it lives
+in (proposing a new one or an extension if step 2 found no fit — don't
+invent architecture silently), and the order of work if several
+artifacts are in scope. If a codebase
 already exists, follow its conventions; if this is the first
 implementation work in the project, the plan includes bootstrapping the
 chosen stack.
@@ -88,10 +89,10 @@ rather than only updating state once everything is finished.
 
 For each selected artifact:
 
-- Write the code for its Steps/Description, covering the Entities Used
-  and any State Changes against the referenced `ST-<n>`. Create the
-  entity in code too if it doesn't exist yet — don't implement behavior
-  against data that isn't there.
+- Write the code for its Main Scenario/Alternative Scenarios/Description,
+  covering the Entities Used and any State Changes against the
+  referenced `ST-<n>`. Create the entity in code too if it doesn't exist
+  yet — don't implement behavior against data that isn't there.
 - Respect `PROJECT.md`'s Constraints and, for anything user-facing,
   `UI.md`'s Style/Default Behaviours.
 - Write the automated tests `QA.md`'s Test Concept calls for at a level
@@ -122,9 +123,9 @@ claiming verification happened.
 Once an artifact's code is written and the build/tests are green, set its
 `implementation_status: implemented` (or leave `in-progress` if only
 partially covered this round — not everything has to finish in one
-iteration) and fill in its **Implementation** section: `Files`, `Tests`,
-and `Notes` (deviations, open follow-ups, manual-test callouts from step
-5). Bump `updated`. Leave `status` itself as-is — it's still about the
+iteration) and fill in its **Implementation** section: `Tests` and
+`Notes` (deviations, open follow-ups, manual-test callouts from step 5).
+Bump `updated`. Leave `status` itself as-is — it's still about the
 specification, not the code (see `references/doc-conventions.md`).
 
 Commit the code and the updated spec file together, message
